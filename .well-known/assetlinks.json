@@ -8,5 +8,15 @@
         "A4:57:D0:11:42:FC:F7:E3:D5:CE:0D:92:B6:2C:45:93:61:41:FE:87:77:F8:CE:72:D0:97:0E:5B:4C:B8:BF:05"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.themaineplayweek.app.dev",
+      "sha256_cert_fingerprints": [
+        "CB:1D:C8:95:D6:0E:DB:76:A9:D1:D3:72:75:1C:87:04:39:4E:BD:E8:C0:57:00:4B:CA:3E:B4:9C:0A:0E:8C:C0"
+      ]
+    }
   }
 ]
