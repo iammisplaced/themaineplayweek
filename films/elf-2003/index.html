@@ -135,8 +135,164 @@
 
       <section class="group-card film-showtimes-box">
         <h2 class="film-showtimes-heading">Showtimes by Theatre</h2>
-        
+        <div class="film-location">
+          <p id="filmLocationSorted" class="film-location-sorted" hidden>
+            Nearest first from
+            <button id="filmLocationChip" class="location-chip film-location-chip" type="button" popovertarget="filmLocationPopover" aria-expanded="false">
+              <svg class="location-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z" /><circle cx="12" cy="10" r="2.3" /></svg>
+              <span id="filmLocationChipLabel" class="location-chip-label"></span>
+            </button>
+          </p>
+          <div id="filmLocationPrompt" class="film-location-prompt">
+            <p class="film-location-prompt-copy">Where are you watching from? We'll put the nearest theatres first.</p>
+            <div class="location-picker">
+            <button class="location-device-btn" type="button" data-action="use-device-location">
+              <svg class="location-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z" /><circle cx="12" cy="10" r="2.3" /></svg>
+              Use my location
+            </button>
+            <form class="location-zip-form" novalidate>
+              <input name="zip" type="text" inputmode="numeric" autocomplete="postal-code" placeholder="or enter a ZIP code" aria-label="ZIP code" />
+              <button class="ghost-btn" type="submit">Go</button>
+            </form>
+            <p class="location-picker-message" role="status" aria-live="polite"></p>
+          </div>
+          </div>
+        </div>
+        <div id="filmLocationPopover" class="location-popover" popover role="dialog" aria-labelledby="filmLocationPopoverTitle">
+          <h2 id="filmLocationPopoverTitle" class="location-popover-title">Your location</h2>
+          <div class="location-picker">
+            <button class="location-device-btn" type="button" data-action="use-device-location">
+              <svg class="location-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z" /><circle cx="12" cy="10" r="2.3" /></svg>
+              Use my location
+            </button>
+            <form class="location-zip-form" novalidate>
+              <input name="zip" type="text" inputmode="numeric" autocomplete="postal-code" placeholder="or enter a ZIP code" aria-label="ZIP code" />
+              <button class="ghost-btn" type="submit">Go</button>
+            </form>
+            <p class="location-picker-message" role="status" aria-live="polite"></p>
+          </div>
+        </div>
         <div class="show-list"><article class="show-item">
+        <div class="show-row">
+          <div
+            data-theatre-lat="44.127541"
+            data-theatre-lng="-70.2260427"
+          >
+            
+            <div class="show-theatre-head">
+              <div class="show-main show-main-theatre">
+                Flagship Cinemas
+                <span class="show-main-city">Auburn<span class="show-distance"></span></span>
+              </div>
+              <a class="show-link" href="https://flagshipcinemas.com/auburn/movie/elf/" target="_blank" rel="noopener noreferrer" aria-label="Tickets at Flagship Cinemas">Tickets</a>
+            </div>
+            <div class="show-schedule"><article class="show-day-card" data-date="2026-12-05">
+                <h3 class="show-schedule-day">Sat, Dec 5</h3>
+                <div class="show-times-grid">
+                  <span class="show-time-chip" data-time="10:00">10:00 AM</span>
+                  
+                </div>
+              </article><article class="show-day-card" data-date="2026-12-06">
+                <h3 class="show-schedule-day">Sun, Dec 6</h3>
+                <div class="show-times-grid">
+                  <span class="show-time-chip" data-time="10:00">10:00 AM</span><span class="show-time-chip" data-time="15:30">3:30 PM</span>
+                  
+                </div>
+              </article></div>
+            
+          </div>
+        </div>
+      </article><article class="show-item">
+        <div class="show-row">
+          <div
+            data-theatre-lat="43.7204846"
+            data-theatre-lng="-70.2352727"
+          >
+            
+            <div class="show-theatre-head">
+              <div class="show-main show-main-theatre">
+                Flagship Cinemas
+                <span class="show-main-city">Falmouth<span class="show-distance"></span></span>
+              </div>
+              <a class="show-link" href="https://flagshipcinemas.com/falmouth/movie/elf/" target="_blank" rel="noopener noreferrer" aria-label="Tickets at Flagship Cinemas">Tickets</a>
+            </div>
+            <div class="show-schedule"><article class="show-day-card" data-date="2026-12-05">
+                <h3 class="show-schedule-day">Sat, Dec 5</h3>
+                <div class="show-times-grid">
+                  <span class="show-time-chip" data-time="10:00">10:00 AM</span>
+                  
+                </div>
+              </article><article class="show-day-card" data-date="2026-12-06">
+                <h3 class="show-schedule-day">Sun, Dec 6</h3>
+                <div class="show-times-grid">
+                  <span class="show-time-chip" data-time="10:00">10:00 AM</span><span class="show-time-chip" data-time="15:30">3:30 PM</span>
+                  
+                </div>
+              </article></div>
+            
+          </div>
+        </div>
+      </article><article class="show-item">
+        <div class="show-row">
+          <div
+            data-theatre-lat="44.0958045"
+            data-theatre-lng="-69.1374609"
+          >
+            
+            <div class="show-theatre-head">
+              <div class="show-main show-main-theatre">
+                Flagship Cinemas
+                <span class="show-main-city">Thomaston<span class="show-distance"></span></span>
+              </div>
+              <a class="show-link" href="https://flagshipcinemas.com/thomaston/movie/elf/" target="_blank" rel="noopener noreferrer" aria-label="Tickets at Flagship Cinemas">Tickets</a>
+            </div>
+            <div class="show-schedule"><article class="show-day-card" data-date="2026-12-05">
+                <h3 class="show-schedule-day">Sat, Dec 5</h3>
+                <div class="show-times-grid">
+                  <span class="show-time-chip" data-time="10:00">10:00 AM</span>
+                  
+                </div>
+              </article><article class="show-day-card" data-date="2026-12-06">
+                <h3 class="show-schedule-day">Sun, Dec 6</h3>
+                <div class="show-times-grid">
+                  <span class="show-time-chip" data-time="10:00">10:00 AM</span><span class="show-time-chip" data-time="15:30">3:30 PM</span>
+                  
+                </div>
+              </article></div>
+            
+          </div>
+        </div>
+      </article><article class="show-item">
+        <div class="show-row">
+          <div
+            data-theatre-lat="44.5428402"
+            data-theatre-lng="-69.6614214"
+          >
+            
+            <div class="show-theatre-head">
+              <div class="show-main show-main-theatre">
+                Flagship Cinemas
+                <span class="show-main-city">Waterville<span class="show-distance"></span></span>
+              </div>
+              <a class="show-link" href="https://flagshipcinemas.com/waterville/movie/elf/" target="_blank" rel="noopener noreferrer" aria-label="Tickets at Flagship Cinemas">Tickets</a>
+            </div>
+            <div class="show-schedule"><article class="show-day-card" data-date="2026-12-05">
+                <h3 class="show-schedule-day">Sat, Dec 5</h3>
+                <div class="show-times-grid">
+                  <span class="show-time-chip" data-time="10:00">10:00 AM</span>
+                  
+                </div>
+              </article><article class="show-day-card" data-date="2026-12-06">
+                <h3 class="show-schedule-day">Sun, Dec 6</h3>
+                <div class="show-times-grid">
+                  <span class="show-time-chip" data-time="10:00">10:00 AM</span><span class="show-time-chip" data-time="15:30">3:30 PM</span>
+                  
+                </div>
+              </article></div>
+            
+          </div>
+        </div>
+      </article><article class="show-item">
         <div class="show-row">
           <div
             data-theatre-lat="43.2504514"
@@ -155,6 +311,36 @@
                 <div class="show-room-label">Room: 5:30 PM: Free Screening</div>
                 <div class="show-times-grid">
                   <span class="show-time-chip" data-time="17:30">5:30 PM</span>
+                  
+                </div>
+              </article></div>
+            
+          </div>
+        </div>
+      </article><article class="show-item">
+        <div class="show-row">
+          <div
+            data-theatre-lat="44.826376"
+            data-theatre-lng="-69.261877"
+          >
+            
+            <div class="show-theatre-head">
+              <div class="show-main show-main-theatre">
+                Spotlight Cinemas
+                <span class="show-main-city">Skowhegan<span class="show-distance"></span></span>
+              </div>
+              <a class="show-link" href="https://spotlightcinemas.com/skowhegan/" target="_blank" rel="noopener noreferrer" aria-label="Tickets at Spotlight Cinemas">Tickets</a>
+            </div>
+            <div class="show-schedule"><article class="show-day-card" data-date="2026-12-04">
+                <h3 class="show-schedule-day">Fri, Dec 4</h3>
+                <div class="show-times-grid">
+                  <span class="show-time-chip show-time-noted" data-time="16:30" tabindex="0" data-note="Free Screening">4:30 PM<span class="show-note-icon" aria-hidden="true">i</span><span class="visually-hidden"> (Note: Free Screening)</span></span>
+                  
+                </div>
+              </article><article class="show-day-card" data-date="2026-12-05">
+                <h3 class="show-schedule-day">Sat, Dec 5</h3>
+                <div class="show-times-grid">
+                  <span class="show-time-chip show-time-noted" data-time="10:00" tabindex="0" data-note="Free Screening">10:00 AM<span class="show-note-icon" aria-hidden="true">i</span><span class="visually-hidden"> (Note: Free Screening)</span></span>
                   
                 </div>
               </article></div>
