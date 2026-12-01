@@ -2,7 +2,7 @@
 //
 // The site renders each day's showtimes into the theatre page's HTML (index.php?date=YYYYMMDD), so
 // no browser is needed. Nothing lists which dates have showings and posted dates can have gaps, so
-// every date in the range is fetched. Times have no AM/PM; see addMeridiems.
+// every date in the range is fetched. Most times have no AM/PM (morning shows may say "10:30a"); see addMeridiems.
 //
 // Usage: node scripts/scrape-spotlight.mjs [--city=Skowhegan|all] [--end=YYYY-MM-DD | --days=7]
 

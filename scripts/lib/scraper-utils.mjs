@@ -150,22 +150,25 @@ export async function fetchJsonInPage(page, url) {
 
 /**
  * Adds AM/PM to a film's times for a day, for sites that list them as "7:15". The times are
- * in order. Noon through 8:59 are PM. 9:00 through 11:59 are AM before one of those and PM
- * after one. A time that leaves unclear, or that can't be read, comes back null.
+ * in order. A time marked "10:30a" / "7:15p" (or "am" / "pm") uses its mark. Otherwise noon
+ * through 8:59 are PM, and 9:00 through 11:59 are AM before a PM time and PM after one. A
+ * time that leaves unclear, or that can't be read, comes back null.
  */
 export function addMeridiems(times) {
-  const hours = times.map(time => {
-    const match = String(time).match(/^(\d{1,2}):[0-5]\d$/);
+  const parsed = times.map(time => {
+    const match = String(time).trim().match(/^(\d{1,2}):([0-5]\d)\s*(?:([ap])\.?(?:m\.?)?)?$/i);
     const hour = match ? Number(match[1]) : 0;
-    return hour >= 1 && hour <= 12 ? hour : null;
+    if (hour < 1 || hour > 12) return null;
+    const mark = match[3] ? (match[3].toLowerCase() === 'a' ? 'AM' : 'PM') : '';
+    return { clock: `${hour}:${match[2]}`, hour, mark };
   });
-  const isAfternoon = hour => hour === 12 || (hour >= 1 && hour <= 8);
-  return times.map((time, index) => {
-    const hour = hours[index];
-    if (hour === null) return null;
-    if (isAfternoon(hour)) return `${time} PM`;
-    if (hours.slice(index + 1).some(isAfternoon)) return `${time} AM`;
-    if (hours.slice(0, index).some(isAfternoon)) return `${time} PM`;
+  const isAfternoon = time => Boolean(time) && (time.mark ? time.mark === 'PM' : time.hour === 12 || time.hour <= 8);
+  return parsed.map((time, index) => {
+    if (!time) return null;
+    if (time.mark) return `${time.clock} ${time.mark}`;
+    if (isAfternoon(time)) return `${time.clock} PM`;
+    if (parsed.slice(index + 1).some(isAfternoon)) return `${time.clock} AM`;
+    if (parsed.slice(0, index).some(isAfternoon)) return `${time.clock} PM`;
     return null;
   });
 }
@@ -206,6 +209,8 @@ export function formatShowtimesCsv(showings, theatreName, theatreCity) {
 
   const rows = [CSV_HEADERS];
   grouped.forEach(showing => {
+    // A film whose every time was skipped (e.g. unclear AM/PM) gets no row: the import rejects rows without times.
+    if (!showing.times.size && !showing.premiumTimes.size) return;
     const notes = [
       ...[...showing.premiumTimes].map(([time, formats]) => `${time}: ${[...formats].join(' · ')}`),
       ...new Set(showing.timeNotes),
