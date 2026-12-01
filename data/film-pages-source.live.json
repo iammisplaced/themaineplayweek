@@ -89,6 +89,52 @@
       ]
     },
     {
+      "id": 579341,
+      "title": "Downeast Hardcore: Stories from The Kave",
+      "year": 2026,
+      "tmdbId": "1721794",
+      "description": "In rural Maine, Kathy Findlay’s underground venue became a refuge for isolated teenagers, where a local scene supported by bands like Agnostic Front, Terror, 100 Demons, and Slapshot offered a sense of belonging.",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/l2sx2G9eCYzyAG0F9nUMznBnDDN.jpg",
+      "director": "Ricky Leighton",
+      "genres": [],
+      "stars": [
+        "Kathy Findlay",
+        "Roger Miret",
+        "Vinnie Stigma"
+      ],
+      "releaseDate": "2026-07-18",
+      "runtime": 69,
+      "certification": "",
+      "originalLanguage": "en",
+      "originalLanguageName": "",
+      "popularity": 0.229,
+      "voteAverage": 0,
+      "voteCount": 0,
+      "staffFavorite": false,
+      "staffFavoriteBy": "",
+      "featuredOnPlayweek": false,
+      "featuredOnPlayweekUrl": "",
+      "theatres": [
+        "Colonial Theatre, Belfast"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-08",
+          "time": "6:30 PM",
+          "isPremium": false,
+          "festivalName": "",
+          "room": "",
+          "notes": "",
+          "theatre": "Colonial Theatre",
+          "city": "Belfast",
+          "theatreWebsite": "colonialtheatre.com",
+          "ticketLink": "colonialtheatre.com",
+          "latitude": 44.4267641,
+          "longitude": -69.0075715
+        }
+      ]
+    },
+    {
       "id": 579356,
       "title": "Elf",
       "year": 2003,
