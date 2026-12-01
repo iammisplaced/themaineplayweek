@@ -17,6 +17,25 @@ test("times that can't be told apart come back null", () => {
   assert.deepEqual(addMeridiems(["soon", "7:00"]), [null, "7:00 PM"]);
 });
 
+test("times marked a/p use their mark", () => {
+  assert.deepEqual(addMeridiems(["10:30a", "1:00", "7:15"]), ["10:30 AM", "1:00 PM", "7:15 PM"]);
+  assert.deepEqual(addMeridiems(["10:00a"]), ["10:00 AM"]);
+  assert.deepEqual(addMeridiems(["9:00 PM", "11:30pm"]), ["9:00 PM", "11:30 PM"]);
+  assert.deepEqual(addMeridiems(["11:00 a.m."]), ["11:00 AM"]);
+  // A marked PM time settles the unmarked morning times before it.
+  assert.deepEqual(addMeridiems(["10:00", "9:30p"]), ["10:00 AM", "9:30 PM"]);
+});
+
+test("formatShowtimesCsv leaves out a film with no times left", () => {
+  const csv = formatShowtimesCsv([
+    { title: 'Kept', date: '2026-12-05', times: ['1:00 PM'] },
+    { title: 'Skipped', date: '2026-12-05', times: [] },
+  ], 'Theatre', 'Town');
+  const lines = csv.split('\n');
+  assert.equal(lines.length, 2);
+  assert.match(lines[1], /^Theatre,Town,Kept,/);
+});
+
 test("formatShowtimesCsv puts each showing's note on its own time", () => {
   const csv = formatShowtimesCsv([
     { title: 'Film', date: '2026-11-10', time: '1:55 PM', note: 'Open Captions' },
