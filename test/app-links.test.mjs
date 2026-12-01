@@ -32,13 +32,15 @@ test('the manifest offers the Play app instead of installing the site', () => {
   );
 });
 
-test('assetlinks.json links the site to the Play app with a full SHA-256 fingerprint', () => {
-  const [{ relation, target }, ...rest] = JSON.parse(read('.well-known/assetlinks.json'));
-  assert.equal(rest.length, 0);
-  assert.deepEqual(relation, ['delegate_permission/common.handle_all_urls']);
-  assert.equal(target.namespace, 'android_app');
-  assert.equal(target.package_name, PLAY_ID);
-  for (const fingerprint of target.sha256_cert_fingerprints) {
-    assert.match(fingerprint, /^([0-9A-F]{2}:){31}[0-9A-F]{2}$/);
+test('assetlinks.json links the site to the Play app and the dev build with full SHA-256 fingerprints', () => {
+  const entries = JSON.parse(read('.well-known/assetlinks.json'));
+  assert.deepEqual(entries.map(({ target }) => target.package_name), [PLAY_ID, `${PLAY_ID}.dev`]);
+  for (const { relation, target } of entries) {
+    assert.deepEqual(relation, ['delegate_permission/common.handle_all_urls']);
+    assert.equal(target.namespace, 'android_app');
+    assert.ok(target.sha256_cert_fingerprints.length > 0);
+    for (const fingerprint of target.sha256_cert_fingerprints) {
+      assert.match(fingerprint, /^([0-9A-F]{2}:){31}[0-9A-F]{2}$/);
+    }
   }
 });
