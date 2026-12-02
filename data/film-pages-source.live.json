@@ -3277,20 +3277,6 @@
       "showings": [
         {
           "date": "2026-12-02",
-          "time": "11:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/27582?date=2026-10-23",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
-        },
-        {
-          "date": "2026-12-02",
           "time": "8:15 PM",
           "isPremium": false,
           "festivalName": "",
@@ -4285,20 +4271,6 @@
           "longitude": -68.6911612
         },
         {
-          "date": "2026-12-02",
-          "time": "11:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/27864?date=2026-11-05",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
-        },
-        {
           "date": "2026-12-03",
           "time": "11:30 AM",
           "isPremium": false,
@@ -4339,20 +4311,6 @@
           "ticketLink": "https://flagshipcinemas.com/falmouth/movie/the-cat-in-the-hat/",
           "latitude": 43.7204846,
           "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-02",
-          "time": "10:55 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/the-cat-in-the-hat/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
         },
         {
           "date": "2026-12-02",
@@ -4524,20 +4482,6 @@
         },
         {
           "date": "2026-12-02",
-          "time": "11:15 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/the-cat-in-the-hat/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-02",
           "time": "2:05 PM",
           "isPremium": false,
           "festivalName": "",
@@ -4689,20 +4633,6 @@
           "ticketLink": "https://flagshipcinemas.com/thomaston/movie/the-cat-in-the-hat/",
           "latitude": 44.0958045,
           "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-02",
-          "time": "11:15 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/the-cat-in-the-hat/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
         },
         {
           "date": "2026-12-02",
@@ -5081,20 +5011,6 @@
           "ticketLink": "https://www.smittyscinema.com/movie/THE-CAT-IN-THE-HAT",
           "latitude": 43.4143151,
           "longitude": -70.7506676
-        },
-        {
-          "date": "2026-12-02",
-          "time": "11:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Bangor Mall Cinemas",
-          "city": "Bangor",
-          "theatreWebsite": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10",
-          "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/27569",
-          "latitude": 44.8277689,
-          "longitude": -68.7524346
         },
         {
           "date": "2026-12-02",
@@ -7450,20 +7366,6 @@
           "ticketLink": "https://flagshipcinemas.com/falmouth/movie/ebenezer/",
           "latitude": 43.7204846,
           "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-02",
-          "time": "10:20 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/ebenezer/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
         },
         {
           "date": "2026-12-02",
@@ -11058,20 +10960,6 @@
         },
         {
           "date": "2026-12-02",
-          "time": "10:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28055?date=2026-11-19",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
-        },
-        {
-          "date": "2026-12-02",
           "time": "12:00 PM",
           "isPremium": false,
           "festivalName": "",
@@ -12682,20 +12570,6 @@
         },
         {
           "date": "2026-12-02",
-          "time": "11:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/the-hunger-games-sunrise-on-the-reaping/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-02",
           "time": "12:00 PM",
           "isPremium": false,
           "festivalName": "",
@@ -13379,20 +13253,6 @@
           "ticketLink": "https://flagshipcinemas.com/falmouth/movie/the-hunger-games-sunrise-on-the-reaping/",
           "latitude": 43.7204846,
           "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-02",
-          "time": "11:10 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/the-hunger-games-sunrise-on-the-reaping/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
         },
         {
           "date": "2026-12-02",
@@ -14180,20 +14040,6 @@
         },
         {
           "date": "2026-12-02",
-          "time": "11:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/the-hunger-games-sunrise-on-the-reaping/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-02",
           "time": "12:00 PM",
           "isPremium": false,
           "festivalName": "",
@@ -14821,20 +14667,6 @@
           "ticketLink": "https://flagshipcinemas.com/thomaston/movie/the-hunger-games-sunrise-on-the-reaping/",
           "latitude": 44.0958045,
           "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-02",
-          "time": "11:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/the-hunger-games-sunrise-on-the-reaping/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
         },
         {
           "date": "2026-12-02",
@@ -16770,20 +16602,6 @@
         },
         {
           "date": "2026-12-02",
-          "time": "11:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Bangor Mall Cinemas",
-          "city": "Bangor",
-          "theatreWebsite": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10",
-          "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/27837?date=2026-11-24",
-          "latitude": 44.8277689,
-          "longitude": -68.7524346
-        },
-        {
-          "date": "2026-12-02",
           "time": "12:00 PM",
           "isPremium": false,
           "festivalName": "",
@@ -18321,20 +18139,6 @@
           "ticketLink": "bradentheater.com",
           "latitude": 46.6871109008789,
           "longitude": -68.0131988525391
-        },
-        {
-          "date": "2026-12-02",
-          "time": "10:45 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28221?date=2026-11-25",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
         },
         {
           "date": "2026-12-02",
@@ -20032,20 +19836,6 @@
         },
         {
           "date": "2026-12-02",
-          "time": "11:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/focker-in-law/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-02",
           "time": "1:30 PM",
           "isPremium": false,
           "festivalName": "",
@@ -20505,20 +20295,6 @@
           "ticketLink": "https://flagshipcinemas.com/falmouth/movie/focker-in-law/",
           "latitude": 43.7204846,
           "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-02",
-          "time": "11:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/focker-in-law/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
         },
         {
           "date": "2026-12-02",
@@ -20998,20 +20774,6 @@
         },
         {
           "date": "2026-12-02",
-          "time": "11:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/focker-in-law/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-02",
           "time": "1:30 PM",
           "isPremium": false,
           "festivalName": "",
@@ -21443,20 +21205,6 @@
           "ticketLink": "https://flagshipcinemas.com/thomaston/movie/focker-in-law/",
           "latitude": 44.0958045,
           "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-02",
-          "time": "11:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/focker-in-law/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
         },
         {
           "date": "2026-12-02",
@@ -24460,20 +24208,6 @@
         },
         {
           "date": "2026-12-02",
-          "time": "10:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28222?date=2026-11-25",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
-        },
-        {
-          "date": "2026-12-02",
           "time": "12:00 PM",
           "isPremium": false,
           "festivalName": "",
@@ -25804,20 +25538,6 @@
         },
         {
           "date": "2026-12-02",
-          "time": "11:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/hexed/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-02",
           "time": "12:10 PM",
           "isPremium": false,
           "festivalName": "",
@@ -26347,34 +26067,6 @@
           "ticketLink": "https://flagshipcinemas.com/falmouth/movie/hexed/",
           "latitude": 43.7204846,
           "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-02",
-          "time": "11:05 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/hexed/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
-        },
-        {
-          "date": "2026-12-02",
-          "time": "11:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/hexed/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
         },
         {
           "date": "2026-12-02",
@@ -27316,20 +27008,6 @@
         },
         {
           "date": "2026-12-02",
-          "time": "11:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/hexed/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-02",
           "time": "12:30 PM",
           "isPremium": false,
           "festivalName": "",
@@ -27803,20 +27481,6 @@
           "ticketLink": "https://flagshipcinemas.com/thomaston/movie/hexed/",
           "latitude": 44.0958045,
           "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-02",
-          "time": "11:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/hexed/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
         },
         {
           "date": "2026-12-02",
@@ -31428,20 +31092,6 @@
           "ticketLink": "https://www.blackbearcinemas.com/movie/i-play-rocky",
           "latitude": 44.9059551,
           "longitude": -68.6911612
-        },
-        {
-          "date": "2026-12-02",
-          "time": "10:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28223?date=2026-11-30",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
         },
         {
           "date": "2026-12-02",
@@ -36604,20 +36254,6 @@
           "ticketLink": "https://www.colonialtheatre.com/movies/paper-tiger-2026",
           "latitude": 44.4267641,
           "longitude": -69.0075715
-        },
-        {
-          "date": "2026-12-02",
-          "time": "11:05 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/paper-tiger/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
         },
         {
           "date": "2026-12-02",
