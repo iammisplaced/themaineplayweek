@@ -2477,8 +2477,8 @@
       "popularity": 100.4547,
       "voteAverage": 8.353,
       "voteCount": 419,
-      "staffFavorite": false,
-      "staffFavoriteBy": "",
+      "staffFavorite": true,
+      "staffFavoriteBy": "Charlie",
       "featuredOnPlayweek": false,
       "featuredOnPlayweekUrl": "",
       "theatres": [
@@ -3416,8 +3416,8 @@
       "popularity": 23.6716,
       "voteAverage": 7.916,
       "voteCount": 385,
-      "staffFavorite": false,
-      "staffFavoriteBy": "",
+      "staffFavorite": true,
+      "staffFavoriteBy": "Julia",
       "featuredOnPlayweek": false,
       "featuredOnPlayweekUrl": "",
       "theatres": [
