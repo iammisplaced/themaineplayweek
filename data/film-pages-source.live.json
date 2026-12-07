@@ -16474,8 +16474,8 @@
       "popularity": 17.4518,
       "voteAverage": 7,
       "voteCount": 66,
-      "staffFavorite": false,
-      "staffFavoriteBy": "",
+      "staffFavorite": true,
+      "staffFavoriteBy": "Tony",
       "featuredOnPlayweek": false,
       "featuredOnPlayweekUrl": "",
       "theatres": [
