@@ -761,20 +761,6 @@
       "showings": [
         {
           "date": "2026-12-08",
-          "time": "11:20 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/spider-man-brand-new-day-2",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-08",
           "time": "6:20 PM",
           "isPremium": false,
           "festivalName": "",
@@ -1234,20 +1220,6 @@
           "ticketLink": "https://flagshipcinemas.com/thomaston/movie/spider-man-brand-new-day-2",
           "latitude": 44.0958045,
           "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-08",
-          "time": "2:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/spider-man-brand-new-day-2",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
         },
         {
           "date": "2026-12-08",
@@ -1699,20 +1671,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "12:10 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Regal Cinemas",
-          "city": "Augusta",
-          "theatreWebsite": "https://www.regmovies.com/theatres/regal-augusta-1704",
-          "ticketLink": "https://www.regmovies.com/movies/spiderman-brand-new-brand-new-day-ho00023283?date=12-04-2026",
-          "latitude": 43.1490064,
-          "longitude": -70.6740573
-        },
-        {
-          "date": "2026-12-08",
           "time": "4:00 PM",
           "isPremium": false,
           "festivalName": "",
@@ -1752,20 +1710,6 @@
           "ticketLink": "https://www.regmovies.com/movies/spiderman-brand-new-brand-new-day-ho00023283?date=12-04-2026",
           "latitude": 43.1490064,
           "longitude": -70.6740573
-        },
-        {
-          "date": "2026-12-08",
-          "time": "11:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Bangor Mall Cinemas",
-          "city": "Bangor",
-          "theatreWebsite": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10",
-          "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/25155?date=2026-07-30",
-          "latitude": 44.8277689,
-          "longitude": -68.7524346
         },
         {
           "date": "2026-12-08",
@@ -4005,20 +3949,6 @@
       "showings": [
         {
           "date": "2026-12-08",
-          "time": "2:15 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Maine Film Center",
-          "city": "Waterville",
-          "theatreWebsite": "https://www.watervillecreates.org/mainefilmcenter/",
-          "ticketLink": "https://www.watervillecreates.org/shows/wicker/",
-          "latitude": 44.5498745,
-          "longitude": -69.62965
-        },
-        {
-          "date": "2026-12-08",
           "time": "6:50 PM",
           "isPremium": false,
           "festivalName": "",
@@ -4126,20 +4056,6 @@
       "showings": [
         {
           "date": "2026-12-08",
-          "time": "12:45 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/Wildwood/611fe9edf74bab2423301ee0/6a907904313ab8d46fb1d2fa",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:45 PM",
           "isPremium": false,
           "festivalName": "",
@@ -4193,20 +4109,6 @@
           "ticketLink": "https://www.applecinemas.com/Wildwood/611fe9edf74bab2423301ee0/6a907904313ab8d46fb1d2fa",
           "latitude": 43.6505461,
           "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:15 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Regal Cinemas",
-          "city": "Augusta",
-          "theatreWebsite": "https://www.regmovies.com/theatres/regal-augusta-1704",
-          "ticketLink": "https://www.regmovies.com/movies/wildwood-ho00021657",
-          "latitude": 43.1490064,
-          "longitude": -70.6740573
         },
         {
           "date": "2026-12-08",
@@ -4489,20 +4391,6 @@
           "ticketLink": "https://www.patriotcinemas.com/movie/you-can-see-everything",
           "latitude": 43.6575821,
           "longitude": -70.2558618
-        },
-        {
-          "date": "2026-12-08",
-          "time": "11:40 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/you-can-see-everything",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
         },
         {
           "date": "2026-12-08",
@@ -5235,20 +5123,6 @@
       ],
       "showings": [
         {
-          "date": "2026-12-08",
-          "time": "12:45 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/the-cat-in-the-hat/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
-        },
-        {
           "date": "2026-12-09",
           "time": "12:45 PM",
           "isPremium": false,
@@ -5361,20 +5235,6 @@
           "longitude": -70.2260427
         },
         {
-          "date": "2026-12-08",
-          "time": "11:15 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/the-cat-in-the-hat/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
           "date": "2026-12-09",
           "time": "11:15 AM",
           "isPremium": false,
@@ -5401,20 +5261,6 @@
           "ticketLink": "https://flagshipcinemas.com/thomaston/movie/the-cat-in-the-hat/",
           "latitude": 44.0958045,
           "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-08",
-          "time": "11:15 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/the-cat-in-the-hat/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
         },
         {
           "date": "2026-12-09",
@@ -5445,20 +5291,6 @@
           "longitude": -69.6614214
         },
         {
-          "date": "2026-12-08",
-          "time": "1:30 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Wells",
-          "theatreWebsite": "https://wells.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/wells/movie/the-cat-in-the-hat/",
-          "latitude": 43.3004064,
-          "longitude": -70.583234
-        },
-        {
           "date": "2026-12-09",
           "time": "1:30 PM",
           "isPremium": false,
@@ -5485,20 +5317,6 @@
           "ticketLink": "https://flagshipcinemas.com/wells/movie/the-cat-in-the-hat/",
           "latitude": 43.3004064,
           "longitude": -70.583234
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:25 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/The-Cat-In-The-Hat/611fea26f74bab2423301ee4/6ad13847d7412b6a1f5cbd60",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
         },
         {
           "date": "2026-12-08",
@@ -5544,20 +5362,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "12:20 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Saco",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fea26f74bab2423301ee4",
-          "ticketLink": "https://www.applecinemas.com/The-Cat-In-The-Hat/611fea26f74bab2423301ee4/6ad13847d7412b6a1f5cbd60",
-          "latitude": 43.5285596,
-          "longitude": -70.4242145
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:35 PM",
           "isPremium": false,
           "festivalName": "",
@@ -5597,20 +5401,6 @@
           "ticketLink": "https://www.applecinemas.com/The-Cat-In-The-Hat/611fea26f74bab2423301ee4/6ad13847d7412b6a1f5cbd60",
           "latitude": 43.5285596,
           "longitude": -70.4242145
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Bangor Mall Cinemas",
-          "city": "Bangor",
-          "theatreWebsite": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10",
-          "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/27569",
-          "latitude": 44.8277689,
-          "longitude": -68.7524346
         },
         {
           "date": "2026-12-08",
@@ -6113,20 +5903,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "1:40 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Nickelodeon Cinemas",
-          "city": "Portland",
-          "theatreWebsite": "patriotcinemas.com",
-          "ticketLink": "https://www.patriotcinemas.com/movie/victorian-psycho",
-          "latitude": 43.6575821,
-          "longitude": -70.2558618
-        },
-        {
-          "date": "2026-12-08",
           "time": "8:00 PM",
           "isPremium": false,
           "festivalName": "",
@@ -6547,20 +6323,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "12:15 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/Wild-Horse-Nine-/611fe9edf74bab2423301ee0/6ac6f6c7bf3a97777157e1be",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:20 PM",
           "isPremium": false,
           "festivalName": "",
@@ -6656,20 +6418,6 @@
           "ticketLink": "https://www.applecinemas.com/Wild-Horse-Nine-/611fe9edf74bab2423301ee0/6ac6f6c7bf3a97777157e1be",
           "latitude": 43.6505461,
           "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:25 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Saco",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fea26f74bab2423301ee4",
-          "ticketLink": "https://www.applecinemas.com/Wild-Horse-Nine-/611fe9edf74bab2423301ee0/6ac6f6c7bf3a97777157e1be",
-          "latitude": 43.5285596,
-          "longitude": -70.4242145
         },
         {
           "date": "2026-12-08",
@@ -6836,20 +6584,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "1:30 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Black Bear Cinemas",
-          "city": "Orono",
-          "theatreWebsite": "blackbearcinemas.com",
-          "ticketLink": "https://www.blackbearcinemas.com/movie/ebenezer",
-          "latitude": 44.9059551,
-          "longitude": -68.6911612
-        },
-        {
-          "date": "2026-12-08",
           "time": "4:10 PM",
           "isPremium": false,
           "festivalName": "",
@@ -7214,34 +6948,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "11:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28113?date=2026-11-30",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
-        },
-        {
-          "date": "2026-12-08",
-          "time": "2:30 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28113?date=2026-11-30",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
-        },
-        {
-          "date": "2026-12-08",
           "time": "5:30 PM",
           "isPremium": false,
           "festivalName": "",
@@ -7463,20 +7169,6 @@
           "ticketLink": "https://rangeleyarts.org/event/movie-ebenezer/",
           "latitude": 44.9651216,
           "longitude": -70.6423591
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:20 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/ebenezer/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
         },
         {
           "date": "2026-12-08",
@@ -7802,20 +7494,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "1:20 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/ebenezer/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
-        },
-        {
-          "date": "2026-12-08",
           "time": "4:20 PM",
           "isPremium": false,
           "festivalName": "",
@@ -8222,20 +7900,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "1:20 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/ebenezer/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:55 PM",
           "isPremium": false,
           "festivalName": "",
@@ -8597,20 +8261,6 @@
           "ticketLink": "https://flagshipcinemas.com/thomaston/movie/ebenezer/",
           "latitude": 44.0958045,
           "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:20 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/ebenezer/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
         },
         {
           "date": "2026-12-08",
@@ -9003,20 +8653,6 @@
           "ticketLink": "https://flagshipcinemas.com/waterville/movie/ebenezer/",
           "latitude": 44.5428402,
           "longitude": -69.6614214
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:45 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Wells",
-          "theatreWebsite": "https://wells.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/wells/movie/ebenezer/",
-          "latitude": 43.3004064,
-          "longitude": -70.583234
         },
         {
           "date": "2026-12-08",
@@ -9381,20 +9017,6 @@
           "ticketLink": "https://flagshipcinemas.com/wells/movie/ebenezer/",
           "latitude": 43.3004064,
           "longitude": -70.583234
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:10 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/Ebenezer/611fe9edf74bab2423301ee0/6ad9095abd16990ca8563968",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
         },
         {
           "date": "2026-12-08",
@@ -9465,20 +9087,6 @@
           "ticketLink": "https://www.applecinemas.com/Ebenezer/611fe9edf74bab2423301ee0/6ad9095abd16990ca8563968",
           "latitude": 43.6505461,
           "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:05 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Saco",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fea26f74bab2423301ee4",
-          "ticketLink": "https://www.applecinemas.com/Ebenezer/611fe9edf74bab2423301ee0/6ad9095abd16990ca8563968",
-          "latitude": 43.5285596,
-          "longitude": -70.4242145
         },
         {
           "date": "2026-12-08",
@@ -9636,20 +9244,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "11:50 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Regal Cinemas",
-          "city": "Augusta",
-          "theatreWebsite": "https://www.regmovies.com/theatres/regal-augusta-1704",
-          "ticketLink": "https://www.regmovies.com/movies/ebenezer-ho00022936?date=11-12-2026",
-          "latitude": 43.1490064,
-          "longitude": -70.6740573
-        },
-        {
-          "date": "2026-12-08",
           "time": "2:50 PM",
           "isPremium": false,
           "festivalName": "",
@@ -9717,20 +9311,6 @@
           "ticketLink": "https://www.regmovies.com/movies/ebenezer-ho00022936?date=11-12-2026",
           "latitude": 43.1490064,
           "longitude": -70.6740573
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:30 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Bangor Mall Cinemas",
-          "city": "Bangor",
-          "theatreWebsite": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10",
-          "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/27836",
-          "latitude": 44.8277689,
-          "longitude": -68.7524346
         },
         {
           "date": "2026-12-08",
@@ -10165,20 +9745,6 @@
           "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/27836",
           "latitude": 44.8277689,
           "longitude": -68.7524346
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:30 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Patriot Cinemas at Freeport Village",
-          "city": "Freeport",
-          "theatreWebsite": "https://www.patriotcinemas.com",
-          "ticketLink": "https://www.patriotcinemas.com/movie/ebenezer",
-          "latitude": 43.8561096191406,
-          "longitude": -70.1030502319336
         },
         {
           "date": "2026-12-08",
@@ -10876,20 +10442,6 @@
       "showings": [
         {
           "date": "2026-12-08",
-          "time": "12:40 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Black Bear Cinemas",
-          "city": "Orono",
-          "theatreWebsite": "blackbearcinemas.com",
-          "ticketLink": "https://www.blackbearcinemas.com/movie/the-hunger-games-sunrise-on-the-reaping",
-          "latitude": 44.9059551,
-          "longitude": -68.6911612
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:20 PM",
           "isPremium": false,
           "festivalName": "",
@@ -11307,34 +10859,6 @@
           "ticketLink": "bradentheater.com",
           "latitude": 46.6871109008789,
           "longitude": -68.0131988525391
-        },
-        {
-          "date": "2026-12-08",
-          "time": "10:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28055?date=2026-11-19",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:50 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28055?date=2026-11-19",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
         },
         {
           "date": "2026-12-08",
@@ -11730,20 +11254,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "1:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Nickelodeon Cinemas",
-          "city": "Portland",
-          "theatreWebsite": "patriotcinemas.com",
-          "ticketLink": "https://www.patriotcinemas.com/movie/the-hunger-games-sunrise-on-the-reaping",
-          "latitude": 43.6575821,
-          "longitude": -70.2558618
-        },
-        {
-          "date": "2026-12-08",
           "time": "4:15 PM",
           "isPremium": false,
           "festivalName": "",
@@ -12301,48 +11811,6 @@
           "ticketLink": "https://templehoulton.com/amy_movie/the-hunger-games-sunrise-on-the-reaping/",
           "latitude": 46.1259988,
           "longitude": -67.8403909
-        },
-        {
-          "date": "2026-12-08",
-          "time": "11:10 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/the-hunger-games-sunrise-on-the-reaping/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/the-hunger-games-sunrise-on-the-reaping/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-08",
-          "time": "2:30 PM",
-          "isPremium": true,
-          "festivalName": "",
-          "room": "",
-          "notes": "3D",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/the-hunger-games-sunrise-on-the-reaping/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
         },
         {
           "date": "2026-12-08",
@@ -12945,48 +12413,6 @@
           "ticketLink": "https://flagshipcinemas.com/falmouth/movie/the-hunger-games-sunrise-on-the-reaping/",
           "latitude": 43.7204846,
           "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-08",
-          "time": "11:10 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/the-hunger-games-sunrise-on-the-reaping/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/the-hunger-games-sunrise-on-the-reaping/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
-        },
-        {
-          "date": "2026-12-08",
-          "time": "2:30 PM",
-          "isPremium": true,
-          "festivalName": "",
-          "room": "",
-          "notes": "3D",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/the-hunger-games-sunrise-on-the-reaping/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
         },
         {
           "date": "2026-12-08",
@@ -13746,48 +13172,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "11:10 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/the-hunger-games-sunrise-on-the-reaping/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/the-hunger-games-sunrise-on-the-reaping/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-08",
-          "time": "2:30 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/the-hunger-games-sunrise-on-the-reaping/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:20 PM",
           "isPremium": false,
           "festivalName": "",
@@ -14233,48 +13617,6 @@
           "ticketLink": "https://flagshipcinemas.com/thomaston/movie/the-hunger-games-sunrise-on-the-reaping/",
           "latitude": 44.0958045,
           "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-08",
-          "time": "11:10 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/the-hunger-games-sunrise-on-the-reaping/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/the-hunger-games-sunrise-on-the-reaping/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
-        },
-        {
-          "date": "2026-12-08",
-          "time": "2:30 PM",
-          "isPremium": true,
-          "festivalName": "",
-          "room": "",
-          "notes": "3D",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/the-hunger-games-sunrise-on-the-reaping/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
         },
         {
           "date": "2026-12-08",
@@ -14740,20 +14082,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "2:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Wells",
-          "theatreWebsite": "https://wells.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/wells/movie/the-hunger-games-sunrise-on-the-reaping/",
-          "latitude": 43.3004064,
-          "longitude": -70.583234
-        },
-        {
-          "date": "2026-12-08",
           "time": "6:00 PM",
           "isPremium": false,
           "festivalName": "",
@@ -14992,34 +14320,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "12:00 PM",
-          "isPremium": true,
-          "festivalName": "",
-          "room": "",
-          "notes": "ScreenX",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/Hunger-Games--Sunrise-on-the-Reaping-Early-Access/611fe9edf74bab2423301ee0/6adbd9bdbd16990ca8563eb9",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:50 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/Hunger-Games--Sunrise-on-the-Reaping-Early-Access/611fe9edf74bab2423301ee0/6adbd9bdbd16990ca8563eb9",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:30 PM",
           "isPremium": true,
           "festivalName": "",
@@ -15185,34 +14485,6 @@
           "ticketLink": "https://www.applecinemas.com/Hunger-Games--Sunrise-on-the-Reaping-Early-Access/611fe9edf74bab2423301ee0/6adbd9bdbd16990ca8563eb9",
           "latitude": 43.6505461,
           "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:00 PM",
-          "isPremium": true,
-          "festivalName": "",
-          "room": "",
-          "notes": "IMAX",
-          "theatre": "Apple Cinemas",
-          "city": "Saco",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fea26f74bab2423301ee4",
-          "ticketLink": "https://www.applecinemas.com/Hunger-Games--Sunrise-on-the-Reaping-Early-Access/611fea26f74bab2423301ee4/6adbd9bdbd16990ca8563eb9",
-          "latitude": 43.5285596,
-          "longitude": -70.4242145
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:20 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Saco",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fea26f74bab2423301ee4",
-          "ticketLink": "https://www.applecinemas.com/Hunger-Games--Sunrise-on-the-Reaping-Early-Access/611fea26f74bab2423301ee4/6adbd9bdbd16990ca8563eb9",
-          "latitude": 43.5285596,
-          "longitude": -70.4242145
         },
         {
           "date": "2026-12-08",
@@ -15440,20 +14712,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "12:40 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Regal Cinemas",
-          "city": "Augusta",
-          "theatreWebsite": "https://www.regmovies.com/theatres/regal-augusta-1704",
-          "ticketLink": "https://www.regmovies.com/movies/the-hunger-games-sunrise-on-the-reaping-ho00022465?date=11-19-2026",
-          "latitude": 43.1490064,
-          "longitude": -70.6740573
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:15 PM",
           "isPremium": false,
           "festivalName": "",
@@ -15563,34 +14821,6 @@
           "ticketLink": "https://www.regmovies.com/movies/the-hunger-games-sunrise-on-the-reaping-ho00022465?date=11-19-2026",
           "latitude": 43.1490064,
           "longitude": -70.6740573
-        },
-        {
-          "date": "2026-12-08",
-          "time": "11:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Bangor Mall Cinemas",
-          "city": "Bangor",
-          "theatreWebsite": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10",
-          "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/27837?date=2026-11-24",
-          "latitude": 44.8277689,
-          "longitude": -68.7524346
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:00 PM",
-          "isPremium": true,
-          "festivalName": "",
-          "room": "",
-          "notes": "3D",
-          "theatre": "Bangor Mall Cinemas",
-          "city": "Bangor",
-          "theatreWebsite": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10",
-          "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/27837?date=2026-11-24",
-          "latitude": 44.8277689,
-          "longitude": -68.7524346
         },
         {
           "date": "2026-12-08",
@@ -16347,20 +15577,6 @@
           "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/27837?date=2026-11-24",
           "latitude": 44.8277689,
           "longitude": -68.7524346
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Patriot Cinemas at Freeport Village",
-          "city": "Freeport",
-          "theatreWebsite": "https://www.patriotcinemas.com",
-          "ticketLink": "https://www.patriotcinemas.com/movie/the-hunger-games-sunrise-on-the-reaping",
-          "latitude": 43.8561096191406,
-          "longitude": -70.1030502319336
         },
         {
           "date": "2026-12-08",
@@ -16783,20 +15999,6 @@
       "showings": [
         {
           "date": "2026-12-08",
-          "time": "1:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Black Bear Cinemas",
-          "city": "Orono",
-          "theatreWebsite": "blackbearcinemas.com",
-          "ticketLink": "https://www.blackbearcinemas.com/movie/focker-in-law",
-          "latitude": 44.9059551,
-          "longitude": -68.6911612
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:50 PM",
           "isPremium": false,
           "festivalName": "",
@@ -17312,34 +16514,6 @@
           "ticketLink": "bradentheater.com",
           "latitude": 46.6871109008789,
           "longitude": -68.0131988525391
-        },
-        {
-          "date": "2026-12-08",
-          "time": "10:45 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28221?date=2026-11-25",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:15 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28221?date=2026-11-25",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
         },
         {
           "date": "2026-12-08",
@@ -17707,20 +16881,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "1:45 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Nickelodeon Cinemas",
-          "city": "Portland",
-          "theatreWebsite": "patriotcinemas.com",
-          "ticketLink": "https://www.patriotcinemas.com/movie/focker-in-law",
-          "latitude": 43.6575821,
-          "longitude": -70.2558618
-        },
-        {
-          "date": "2026-12-08",
           "time": "4:20 PM",
           "isPremium": false,
           "festivalName": "",
@@ -18082,34 +17242,6 @@
           "ticketLink": "https://templehoulton.com/amy_movie/focker-in-law-2/",
           "latitude": 46.1259988,
           "longitude": -67.8403909
-        },
-        {
-          "date": "2026-12-08",
-          "time": "11:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/focker-in-law/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:30 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/focker-in-law/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
         },
         {
           "date": "2026-12-08",
@@ -18614,34 +17746,6 @@
           "ticketLink": "https://flagshipcinemas.com/falmouth/movie/focker-in-law/",
           "latitude": 43.7204846,
           "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-08",
-          "time": "11:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/focker-in-law/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:30 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/focker-in-law/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
         },
         {
           "date": "2026-12-08",
@@ -19149,34 +18253,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "11:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/focker-in-law/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:30 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/focker-in-law/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-08",
           "time": "4:00 PM",
           "isPremium": false,
           "festivalName": "",
@@ -19650,34 +18726,6 @@
           "ticketLink": "https://flagshipcinemas.com/thomaston/movie/focker-in-law/",
           "latitude": 44.0958045,
           "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-08",
-          "time": "11:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/focker-in-law/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:30 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/focker-in-law/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
         },
         {
           "date": "2026-12-08",
@@ -20185,20 +19233,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "1:35 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Wells",
-          "theatreWebsite": "https://wells.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/wells/movie/focker-in-law/",
-          "latitude": 43.3004064,
-          "longitude": -70.583234
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:55 PM",
           "isPremium": false,
           "festivalName": "",
@@ -20560,34 +19594,6 @@
           "ticketLink": "https://flagshipcinemas.com/wells/movie/focker-in-law/",
           "latitude": 43.3004064,
           "longitude": -70.583234
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:05 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/Focker-In-Law/611fe9edf74bab2423301ee0/6aea5bd44476d6945185ea5d",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
-          "time": "2:30 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/Focker-In-Law/611fe9edf74bab2423301ee0/6aea5bd44476d6945185ea5d",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
         },
         {
           "date": "2026-12-08",
@@ -20700,20 +19706,6 @@
           "ticketLink": "https://www.applecinemas.com/Focker-In-Law/611fe9edf74bab2423301ee0/6aea5bd44476d6945185ea5d",
           "latitude": 43.6505461,
           "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:50 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Saco",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fea26f74bab2423301ee4",
-          "ticketLink": "https://www.applecinemas.com/Focker-In-Law/611fe9edf74bab2423301ee0/6aea5bd44476d6945185ea5d",
-          "latitude": 43.5285596,
-          "longitude": -70.4242145
         },
         {
           "date": "2026-12-08",
@@ -20843,20 +19835,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "12:15 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Regal Cinemas",
-          "city": "Augusta",
-          "theatreWebsite": "https://www.regmovies.com/theatres/regal-augusta-1704",
-          "ticketLink": "https://www.regmovies.com/movies/fockerinlaw-ho00021471?date=11-25-2026",
-          "latitude": 43.1490064,
-          "longitude": -70.6740573
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:30 PM",
           "isPremium": false,
           "festivalName": "",
@@ -20924,20 +19902,6 @@
           "ticketLink": "https://www.regmovies.com/movies/fockerinlaw-ho00021471?date=11-25-2026",
           "latitude": 43.1490064,
           "longitude": -70.6740573
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:15 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Bangor Mall Cinemas",
-          "city": "Bangor",
-          "theatreWebsite": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10",
-          "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/28057?date=2026-11-25",
-          "latitude": 44.8277689,
-          "longitude": -68.7524346
         },
         {
           "date": "2026-12-08",
@@ -21358,20 +20322,6 @@
           "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/28057?date=2026-11-25",
           "latitude": 44.8277689,
           "longitude": -68.7524346
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:20 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Patriot Cinemas at Freeport Village",
-          "city": "Freeport",
-          "theatreWebsite": "https://www.patriotcinemas.com",
-          "ticketLink": "https://www.patriotcinemas.com/movie/focker-in-law",
-          "latitude": 43.8561096191406,
-          "longitude": -70.1030502319336
         },
         {
           "date": "2026-12-08",
@@ -21796,20 +20746,6 @@
       "showings": [
         {
           "date": "2026-12-08",
-          "time": "1:10 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Black Bear Cinemas",
-          "city": "Orono",
-          "theatreWebsite": "blackbearcinemas.com",
-          "ticketLink": "https://www.blackbearcinemas.com/movie/hexed",
-          "latitude": 44.9059551,
-          "longitude": -68.6911612
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:40 PM",
           "isPremium": false,
           "festivalName": "",
@@ -22409,34 +21345,6 @@
           "ticketLink": "https://centertheatrefortheperformingarts.thundertix.com/events/272808",
           "latitude": 45.183952,
           "longitude": -69.2292565
-        },
-        {
-          "date": "2026-12-08",
-          "time": "10:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28222?date=2026-11-25",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28222?date=2026-11-25",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
         },
         {
           "date": "2026-12-08",
@@ -22916,34 +21824,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "11:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/hexed/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-08",
-          "time": "2:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/hexed/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-08",
           "time": "4:30 PM",
           "isPremium": true,
           "festivalName": "",
@@ -23473,62 +22353,6 @@
           "ticketLink": "https://flagshipcinemas.com/falmouth/movie/hexed/",
           "latitude": 43.7204846,
           "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-08",
-          "time": "11:05 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/hexed/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
-        },
-        {
-          "date": "2026-12-08",
-          "time": "11:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/hexed/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:35 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/hexed/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
-        },
-        {
-          "date": "2026-12-08",
-          "time": "2:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/hexed/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
         },
         {
           "date": "2026-12-08",
@@ -24159,34 +22983,6 @@
           "ticketLink": "https://flagshipcinemas.com/auburn/movie/hexed/",
           "latitude": 44.127541,
           "longitude": -70.2260427
-        },
-        {
-          "date": "2026-12-08",
-          "time": "11:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/hexed/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-08",
-          "time": "2:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/hexed/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
         },
         {
           "date": "2026-12-08",
@@ -24680,34 +23476,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "11:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/hexed/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
-        },
-        {
-          "date": "2026-12-08",
-          "time": "2:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/hexed/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
-        },
-        {
-          "date": "2026-12-08",
           "time": "4:30 PM",
           "isPremium": true,
           "festivalName": "",
@@ -25240,20 +24008,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "1:55 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Wells",
-          "theatreWebsite": "https://wells.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/wells/movie/hexed/",
-          "latitude": 43.3004064,
-          "longitude": -70.583234
-        },
-        {
-          "date": "2026-12-08",
           "time": "4:25 PM",
           "isPremium": true,
           "festivalName": "",
@@ -25615,48 +24369,6 @@
           "ticketLink": "https://flagshipcinemas.com/wells/movie/hexed/",
           "latitude": 43.3004064,
           "longitude": -70.583234
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:10 PM",
-          "isPremium": true,
-          "festivalName": "",
-          "room": "",
-          "notes": "ACX",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/Hexed--2026-/611fe9edf74bab2423301ee0/6ace5b97d7412b6a1f5cad35",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:40 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/Hexed--2026-/611fe9edf74bab2423301ee0/6ace5b97d7412b6a1f5cad35",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:30 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/Hexed--2026-/611fe9edf74bab2423301ee0/6ace5b97d7412b6a1f5cad35",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
         },
         {
           "date": "2026-12-08",
@@ -25755,20 +24467,6 @@
           "ticketLink": "https://www.applecinemas.com/Hexed--2026-/611fe9edf74bab2423301ee0/6ace5b97d7412b6a1f5cad35",
           "latitude": 43.6505461,
           "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Saco",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fea26f74bab2423301ee4",
-          "ticketLink": "https://www.applecinemas.com/Hexed--2026-/611fea26f74bab2423301ee4/6ace5b97d7412b6a1f5cad35",
-          "latitude": 43.5285596,
-          "longitude": -70.4242145
         },
         {
           "date": "2026-12-08",
@@ -25895,20 +24593,6 @@
           "ticketLink": "https://www.smittyscinema.com/movie/HEXED",
           "latitude": 43.9381304,
           "longitude": -69.9812435
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:50 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Regal Cinemas",
-          "city": "Augusta",
-          "theatreWebsite": "https://www.regmovies.com/theatres/regal-augusta-1704",
-          "ticketLink": "https://www.regmovies.com/movies/hexed-ho00021512",
-          "latitude": 43.1490064,
-          "longitude": -70.6740573
         },
         {
           "date": "2026-12-08",
@@ -25982,20 +24666,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "12:15 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Bangor Mall Cinemas",
-          "city": "Bangor",
-          "theatreWebsite": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10",
-          "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/27840?date=2026-11-25",
-          "latitude": 44.8277689,
-          "longitude": -68.7524346
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:15 PM",
           "isPremium": true,
           "festivalName": "",
@@ -26413,20 +25083,6 @@
           "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/27840?date=2026-11-25",
           "latitude": 44.8277689,
           "longitude": -68.7524346
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:10 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Patriot Cinemas at Freeport Village",
-          "city": "Freeport",
-          "theatreWebsite": "https://www.patriotcinemas.com",
-          "ticketLink": "https://www.patriotcinemas.com/movie/hexed",
-          "latitude": 43.8561096191406,
-          "longitude": -70.1030502319336
         },
         {
           "date": "2026-12-08",
@@ -26834,34 +25490,6 @@
       "showings": [
         {
           "date": "2026-12-08",
-          "time": "10:45 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28233?date=2026-11-25",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:30 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28233?date=2026-11-25",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
-        },
-        {
-          "date": "2026-12-08",
           "time": "4:15 PM",
           "isPremium": false,
           "festivalName": "",
@@ -26988,20 +25616,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "12:30 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/Hershey/611fe9edf74bab2423301ee0/6aeb71fc1a2432cc99ee3a3d",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
           "time": "5:50 PM",
           "isPremium": false,
           "festivalName": "",
@@ -27041,20 +25655,6 @@
           "ticketLink": "https://www.applecinemas.com/Hershey/611fe9edf74bab2423301ee0/6aeb71fc1a2432cc99ee3a3d",
           "latitude": 43.6505461,
           "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:10 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Saco",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fea26f74bab2423301ee4",
-          "ticketLink": "https://www.applecinemas.com/Hershey/611fe9edf74bab2423301ee0/6aeb71fc1a2432cc99ee3a3d",
-          "latitude": 43.5285596,
-          "longitude": -70.4242145
         },
         {
           "date": "2026-12-08",
@@ -27204,20 +25804,6 @@
       "showings": [
         {
           "date": "2026-12-08",
-          "time": "1:20 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Black Bear Cinemas",
-          "city": "Orono",
-          "theatreWebsite": "blackbearcinemas.com",
-          "ticketLink": "https://www.blackbearcinemas.com/movie/i-play-rocky",
-          "latitude": 44.9059551,
-          "longitude": -68.6911612
-        },
-        {
-          "date": "2026-12-08",
           "time": "4:00 PM",
           "isPremium": false,
           "festivalName": "",
@@ -27467,34 +26053,6 @@
           "ticketLink": "https://www.blackbearcinemas.com/movie/i-play-rocky",
           "latitude": 44.9059551,
           "longitude": -68.6911612
-        },
-        {
-          "date": "2026-12-08",
-          "time": "11:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28223?date=2026-11-30",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
-        },
-        {
-          "date": "2026-12-08",
-          "time": "2:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28223?date=2026-11-30",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
         },
         {
           "date": "2026-12-08",
@@ -27764,20 +26322,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "12:50 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://falmouth.flagshipcinemas.com/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:50 PM",
           "isPremium": false,
           "festivalName": "",
@@ -27887,20 +26431,6 @@
           "ticketLink": "https://falmouth.flagshipcinemas.com/",
           "latitude": 43.7204846,
           "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:30 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/i-play-rocky/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
         },
         {
           "date": "2026-12-08",
@@ -27985,20 +26515,6 @@
           "ticketLink": "https://flagshipcinemas.com/falmouth/movie/i-play-rocky/",
           "latitude": 44.127541,
           "longitude": -70.2260427
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:50 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://waterville.flagshipcinemas.com/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
         },
         {
           "date": "2026-12-08",
@@ -28212,20 +26728,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "1:40 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Wells",
-          "theatreWebsite": "https://wells.flagshipcinemas.com/",
-          "ticketLink": "https://wells.flagshipcinemas.com/",
-          "latitude": 43.3004064,
-          "longitude": -70.583234
-        },
-        {
-          "date": "2026-12-08",
           "time": "4:10 PM",
           "isPremium": false,
           "festivalName": "",
@@ -28310,20 +26812,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "12:55 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/I-Play-Rocky/611fe9edf74bab2423301ee0/6aed273b1a2432cc99ee3f9a",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:50 PM",
           "isPremium": false,
           "festivalName": "",
@@ -28391,20 +26879,6 @@
           "ticketLink": "https://www.applecinemas.com/I-Play-Rocky/611fe9edf74bab2423301ee0/6aed273b1a2432cc99ee3f9a",
           "latitude": 43.6505461,
           "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:10 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Saco",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fea26f74bab2423301ee4",
-          "ticketLink": "https://www.applecinemas.com/I-Play-Rocky/611fe9edf74bab2423301ee0/6aed273b1a2432cc99ee3f9a",
-          "latitude": 43.5285596,
-          "longitude": -70.4242145
         },
         {
           "date": "2026-12-08",
@@ -28520,20 +26994,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "12:30 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Bangor Mall Cinemas",
-          "city": "Bangor",
-          "theatreWebsite": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10",
-          "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/28119?date=2026-11-24",
-          "latitude": 44.8277689,
-          "longitude": -68.7524346
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:30 PM",
           "isPremium": false,
           "festivalName": "",
@@ -28923,20 +27383,6 @@
           "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/28119?date=2026-11-24",
           "latitude": 44.8277689,
           "longitude": -68.7524346
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:40 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Patriot Cinemas at Freeport Village",
-          "city": "Freeport",
-          "theatreWebsite": "https://www.patriotcinemas.com",
-          "ticketLink": "https://www.patriotcinemas.com/movie/i-play-rocky",
-          "latitude": 43.8561096191406,
-          "longitude": -70.1030502319336
         },
         {
           "date": "2026-12-08",
@@ -29692,20 +28138,6 @@
       "showings": [
         {
           "date": "2026-12-08",
-          "time": "2:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Strand Theatre",
-          "city": "Rockland",
-          "theatreWebsite": "https://www.rocklandstrand.com/",
-          "ticketLink": "https://strandfilms.eventive.org/Program_Guide/6b05fcd7722e7eee8fda4197",
-          "latitude": 44.1031144,
-          "longitude": -69.1088235
-        },
-        {
-          "date": "2026-12-08",
           "time": "7:00 PM",
           "isPremium": false,
           "festivalName": "",
@@ -29784,20 +28216,6 @@
         "Bangor Mall Cinemas, Bangor"
       ],
       "showings": [
-        {
-          "date": "2026-12-08",
-          "time": "2:20 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "4:45 PM, 7:10 PM: Open Captions",
-          "theatre": "Maine Film Center",
-          "city": "Waterville",
-          "theatreWebsite": "https://www.watervillecreates.org/mainefilmcenter/",
-          "ticketLink": "https://www.watervillecreates.org/shows/club-kid/",
-          "latitude": 44.5498745,
-          "longitude": -69.62965
-        },
         {
           "date": "2026-12-08",
           "time": "4:45 PM",
@@ -30007,20 +28425,6 @@
           "ticketLink": "https://www.watervillecreates.org/shows/club-kid/",
           "latitude": 44.5498745,
           "longitude": -69.62965
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:30 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Nickelodeon Cinemas",
-          "city": "Portland",
-          "theatreWebsite": "patriotcinemas.com",
-          "ticketLink": "https://www.patriotcinemas.com/movie/club-kid",
-          "latitude": 43.6575821,
-          "longitude": -70.2558618
         },
         {
           "date": "2026-12-08",
@@ -30536,20 +28940,6 @@
           "ticketLink": "https://www.applecinemas.com/Paper-Tiger/611fe9edf74bab2423301ee0/6ae4f91e0e4f862f81cbed14",
           "latitude": 43.6505461,
           "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:15 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Saco",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fea26f74bab2423301ee4",
-          "ticketLink": "https://www.applecinemas.com/Paper-Tiger/611fe9edf74bab2423301ee0/6ae4f91e0e4f862f81cbed14",
-          "latitude": 43.5285596,
-          "longitude": -70.4242145
         },
         {
           "date": "2026-12-08",
@@ -31577,20 +29967,6 @@
       "showings": [
         {
           "date": "2026-12-08",
-          "time": "12:50 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Black Bear Cinemas",
-          "city": "Orono",
-          "theatreWebsite": "blackbearcinemas.com",
-          "ticketLink": "https://www.blackbearcinemas.com/movie/behemoth",
-          "latitude": 44.9059551,
-          "longitude": -68.6911612
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:30 PM",
           "isPremium": false,
           "festivalName": "",
@@ -31815,34 +30191,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "11:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28346?date=2026-12-04",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
-        },
-        {
-          "date": "2026-12-08",
-          "time": "2:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28346?date=2026-12-04",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
-        },
-        {
-          "date": "2026-12-08",
           "time": "5:00 PM",
           "isPremium": false,
           "festivalName": "",
@@ -31924,20 +30272,6 @@
           "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28346?date=2026-12-04",
           "latitude": 43.6312987,
           "longitude": -70.3244985
-        },
-        {
-          "date": "2026-12-08",
-          "time": "2:10 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "4:35 PM, 7:05 PM: Open Captions",
-          "theatre": "Maine Film Center",
-          "city": "Waterville",
-          "theatreWebsite": "https://www.watervillecreates.org/mainefilmcenter/",
-          "ticketLink": "https://www.watervillecreates.org/shows/behemoth/",
-          "latitude": 44.5498745,
-          "longitude": -69.62965
         },
         {
           "date": "2026-12-08",
@@ -32375,20 +30709,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "1:10 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/behemoth/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-08",
           "time": "4:10 PM",
           "isPremium": false,
           "festivalName": "",
@@ -32809,20 +31129,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "12:50 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/behemoth/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:40 PM",
           "isPremium": false,
           "festivalName": "",
@@ -33075,20 +31381,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "12:50 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/behemoth/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:50 PM",
           "isPremium": false,
           "festivalName": "",
@@ -33397,20 +31689,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "1:15 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/BEHEMOTH--/611fe9edf74bab2423301ee0/6b05b8b3dd234ecb7b8f4dbe",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
           "time": "4:10 PM",
           "isPremium": false,
           "festivalName": "",
@@ -33478,20 +31756,6 @@
           "ticketLink": "https://www.applecinemas.com/BEHEMOTH--/611fe9edf74bab2423301ee0/6b05b8b3dd234ecb7b8f4dbe",
           "latitude": 43.6505461,
           "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:45 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Saco",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fea26f74bab2423301ee4",
-          "ticketLink": "https://www.applecinemas.com/BEHEMOTH--/611fe9edf74bab2423301ee0/6b05b8b3dd234ecb7b8f4dbe",
-          "latitude": 43.5285596,
-          "longitude": -70.4242145
         },
         {
           "date": "2026-12-08",
@@ -33565,20 +31829,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "12:30 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Regal Cinemas",
-          "city": "Augusta",
-          "theatreWebsite": "https://www.regmovies.com/theatres/regal-augusta-1704",
-          "ticketLink": "https://www.regmovies.com/movies/behemoth-ho00022116",
-          "latitude": 43.1490064,
-          "longitude": -70.6740573
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:40 PM",
           "isPremium": false,
           "festivalName": "",
@@ -33646,20 +31896,6 @@
           "ticketLink": "https://www.regmovies.com/movies/behemoth-ho00022116",
           "latitude": 43.1490064,
           "longitude": -70.6740573
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:45 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Bangor Mall Cinemas",
-          "city": "Bangor",
-          "theatreWebsite": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10",
-          "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/28337",
-          "latitude": 44.8277689,
-          "longitude": -68.7524346
         },
         {
           "date": "2026-12-08",
@@ -33966,20 +32202,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "1:30 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Regal Cinemas",
-          "city": "Augusta",
-          "theatreWebsite": "https://www.regmovies.com/theatres/regal-augusta-1704",
-          "ticketLink": "https://www.regmovies.com/movies/maatrubhumi-may-war-rest-in-peace-hindi-ho00023331?date=12-04-2026",
-          "latitude": 43.1490064,
-          "longitude": -70.6740573
-        },
-        {
-          "date": "2026-12-08",
           "time": "6:40 PM",
           "isPremium": false,
           "festivalName": "",
@@ -34073,20 +32295,6 @@
       "showings": [
         {
           "date": "2026-12-08",
-          "time": "1:40 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Black Bear Cinemas",
-          "city": "Orono",
-          "theatreWebsite": "blackbearcinemas.com",
-          "ticketLink": "https://www.blackbearcinemas.com/movie/violent-night-2",
-          "latitude": 44.9059551,
-          "longitude": -68.6911612
-        },
-        {
-          "date": "2026-12-08",
           "time": "4:20 PM",
           "isPremium": false,
           "festivalName": "",
@@ -34476,34 +32684,6 @@
           "ticketLink": "https://www.blackbearcinemas.com/movie/violent-night-2",
           "latitude": 44.9059551,
           "longitude": -68.6911612
-        },
-        {
-          "date": "2026-12-08",
-          "time": "10:45 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28347?date=2026-12-04",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:15 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28347?date=2026-12-04",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
         },
         {
           "date": "2026-12-08",
@@ -34815,20 +32995,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "1:20 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Nickelodeon Cinemas",
-          "city": "Portland",
-          "theatreWebsite": "patriotcinemas.com",
-          "ticketLink": "https://www.patriotcinemas.com/movie/violent-night-2",
-          "latitude": 43.6575821,
-          "longitude": -70.2558618
-        },
-        {
-          "date": "2026-12-08",
           "time": "4:00 PM",
           "isPremium": false,
           "festivalName": "",
@@ -35305,34 +33471,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "11:25 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/violent-night-2/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:55 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/violent-night-2/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-08",
           "time": "4:25 PM",
           "isPremium": false,
           "festivalName": "",
@@ -35750,34 +33888,6 @@
           "ticketLink": "https://flagshipcinemas.com/falmouth/movie/violent-night-2/",
           "latitude": 43.7204846,
           "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-08",
-          "time": "11:25 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/violent-night-2/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:55 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/violent-night-2/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
         },
         {
           "date": "2026-12-08",
@@ -36215,34 +34325,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "11:25 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/violent-night-2/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:55 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/violent-night-2/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-08",
           "time": "4:25 PM",
           "isPremium": false,
           "festivalName": "",
@@ -36632,34 +34714,6 @@
           "ticketLink": "https://flagshipcinemas.com/thomaston/movie/violent-night-2/",
           "latitude": 44.0958045,
           "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-08",
-          "time": "11:25 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/violent-night-2/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:55 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/violent-night-2/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
         },
         {
           "date": "2026-12-08",
@@ -37083,20 +35137,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "1:50 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Wells",
-          "theatreWebsite": "https://wells.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/wells/movie/violent-night-2/",
-          "latitude": 43.3004064,
-          "longitude": -70.583234
-        },
-        {
-          "date": "2026-12-08",
           "time": "4:20 PM",
           "isPremium": false,
           "festivalName": "",
@@ -37458,20 +35498,6 @@
           "ticketLink": "https://flagshipcinemas.com/wells/movie/violent-night-2/",
           "latitude": 43.3004064,
           "longitude": -70.583234
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:20 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/Violent-Night-2/611fe9edf74bab2423301ee0/6aee1d661a2432cc99ee423c",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
         },
         {
           "date": "2026-12-08",
@@ -37598,20 +35624,6 @@
           "ticketLink": "https://www.applecinemas.com/Violent-Night-2/611fe9edf74bab2423301ee0/6aee1d661a2432cc99ee423c",
           "latitude": 43.6505461,
           "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:30 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Saco",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fea26f74bab2423301ee4",
-          "ticketLink": "https://www.applecinemas.com/Violent-Night-2/611fe9edf74bab2423301ee0/6aee1d661a2432cc99ee423c",
-          "latitude": 43.5285596,
-          "longitude": -70.4242145
         },
         {
           "date": "2026-12-08",
@@ -37769,20 +35781,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "1:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Regal Cinemas",
-          "city": "Augusta",
-          "theatreWebsite": "https://www.regmovies.com/theatres/regal-augusta-1704",
-          "ticketLink": "https://www.regmovies.com/movies/violent-night-2-ho00023034",
-          "latitude": 43.1490064,
-          "longitude": -70.6740573
-        },
-        {
-          "date": "2026-12-08",
           "time": "4:10 PM",
           "isPremium": false,
           "festivalName": "",
@@ -37850,20 +35848,6 @@
           "ticketLink": "https://www.regmovies.com/movies/violent-night-2-ho00023034",
           "latitude": 43.1490064,
           "longitude": -70.6740573
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:45 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Bangor Mall Cinemas",
-          "city": "Bangor",
-          "theatreWebsite": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10",
-          "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/28230?date=2026-12-03",
-          "latitude": 44.8277689,
-          "longitude": -68.7524346
         },
         {
           "date": "2026-12-08",
@@ -38298,20 +36282,6 @@
           "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/28230?date=2026-12-03",
           "latitude": 44.8277689,
           "longitude": -68.7524346
-        },
-        {
-          "date": "2026-12-08",
-          "time": "1:50 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Patriot Cinemas at Freeport Village",
-          "city": "Freeport",
-          "theatreWebsite": "https://www.patriotcinemas.com",
-          "ticketLink": "https://www.patriotcinemas.com/movie/violent-night-2",
-          "latitude": 43.8561096191406,
-          "longitude": -70.1030502319336
         },
         {
           "date": "2026-12-08",
@@ -41799,20 +39769,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "1:10 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Nickelodeon Cinemas",
-          "city": "Portland",
-          "theatreWebsite": "patriotcinemas.com",
-          "ticketLink": "https://www.patriotcinemas.com/movie/elsinore",
-          "latitude": 43.6575821,
-          "longitude": -70.2558618
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:45 PM",
           "isPremium": false,
           "festivalName": "",
@@ -42861,20 +40817,6 @@
       "showings": [
         {
           "date": "2026-12-08",
-          "time": "12:35 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/-Flavia--Girl-Detective/611fe9edf74bab2423301ee0/6b0df7a8af6cbec47ba388ae",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
           "time": "2:55 PM",
           "isPremium": false,
           "festivalName": "",
@@ -43110,20 +41052,6 @@
       "showings": [
         {
           "date": "2026-12-08",
-          "time": "1:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/Ray-Gunn/611fe9edf74bab2423301ee0/6af77f061a2432cc99ee6660",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
           "time": "3:50 PM",
           "isPremium": false,
           "festivalName": "",
@@ -43191,20 +41119,6 @@
           "ticketLink": "https://www.applecinemas.com/Ray-Gunn/611fe9edf74bab2423301ee0/6af77f061a2432cc99ee6660",
           "latitude": 43.6505461,
           "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-08",
-          "time": "12:40 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Saco",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fea26f74bab2423301ee4",
-          "ticketLink": "https://www.applecinemas.com/Ray-Gunn/611fe9edf74bab2423301ee0/6af77f061a2432cc99ee6660",
-          "latitude": 43.5285596,
-          "longitude": -70.4242145
         },
         {
           "date": "2026-12-08",
