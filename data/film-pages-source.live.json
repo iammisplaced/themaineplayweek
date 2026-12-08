@@ -42782,6 +42782,55 @@
           "longitude": -69.62965
         }
       ]
+    },
+    {
+      "id": 580361,
+      "title": "Moby Dick",
+      "year": 1956,
+      "tmdbId": "10339",
+      "description": "",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/7JXcm3RyWlGsRCZ0YlOliWr6TNv.jpg",
+      "director": "John Huston",
+      "genres": [
+        "Adventure",
+        "Drama"
+      ],
+      "stars": [
+        "Gregory Peck",
+        "Richard Basehart",
+        "Leo Genn"
+      ],
+      "releaseDate": "1956-06-27",
+      "runtime": 0,
+      "certification": "",
+      "originalLanguage": "",
+      "originalLanguageName": "",
+      "popularity": 3.7951,
+      "voteAverage": 7.057,
+      "voteCount": 506,
+      "staffFavorite": false,
+      "staffFavoriteBy": "",
+      "featuredOnPlayweek": false,
+      "featuredOnPlayweekUrl": "",
+      "theatres": [
+        "Mechanics' Hall, Portland"
+      ],
+      "showings": [
+        {
+          "date": "2026-12-15",
+          "time": "7:00 PM",
+          "isPremium": false,
+          "festivalName": "",
+          "room": "",
+          "notes": "",
+          "theatre": "Mechanics' Hall",
+          "city": "Portland",
+          "theatreWebsite": "https://mechanicshallmaine.org/",
+          "ticketLink": "https://www.eventbrite.com/e/moby-dick-1956-film-screening-book-giveaway-tickets-2004787940698?aff=oddtdtcreator",
+          "latitude": 43.6540718078613,
+          "longitude": -70.2630310058594
+        }
+      ]
     }
   ]
 }
