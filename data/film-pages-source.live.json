@@ -4094,20 +4094,6 @@
         },
         {
           "date": "2026-12-08",
-          "time": "9:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Regal Cinemas",
-          "city": "Augusta",
-          "theatreWebsite": "https://www.regmovies.com/theatres/regal-augusta-1704",
-          "ticketLink": "https://www.regmovies.com/movies/ebenezer-ho00022936?date=11-12-2026",
-          "latitude": 43.1490064,
-          "longitude": -70.6740573
-        },
-        {
-          "date": "2026-12-08",
           "time": "11:50 AM",
           "isPremium": false,
           "festivalName": "",
