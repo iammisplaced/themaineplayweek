@@ -93,12 +93,17 @@ const RETRY_DELAYS_MS = [5000, 15000];
 
 /** fetch() that paces requests and retries 403/429/5xx and network errors. Returns the body text. */
 export async function fetchText(url, init = {}) {
+  return (await fetchTextWithHeaders(url, init)).text;
+}
+
+// Like fetchText, but also returns the response headers.
+export async function fetchTextWithHeaders(url, init = {}) {
   for (let attempt = 0; ; attempt++) {
     await sleep(REQUEST_DELAY_MS);
     let reason;
     try {
       const res = await fetch(url, { ...init, headers: { 'user-agent': USER_AGENT, ...init.headers } });
-      if (res.ok) return await res.text();
+      if (res.ok) return { text: await res.text(), headers: res.headers };
       reason = `HTTP ${res.status}`;
       const retryable = res.status === 403 || res.status === 429 || res.status >= 500;
       if (!retryable) throw new Error(`${url}: ${reason}`);

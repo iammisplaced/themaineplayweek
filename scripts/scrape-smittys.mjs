@@ -9,11 +9,13 @@
 import { compareTimes } from '../js/shared.js';
 import {
   fetchText,
+  fetchTextWithHeaders,
   formatShowtimesCsv,
   getArg,
   logCoverage,
   prompt,
   resolveDateRange,
+  sleep,
   writeScrapedCsv,
 } from './lib/scraper-utils.mjs';
 
@@ -74,17 +76,80 @@ function parseJsonLenient(raw) {
   }
 }
 
-async function getMovieUrls(city) {
-  const html = await fetchText(`${BASE_URL}/movie-theater/${city.toLowerCase()}`);
-  const byKey = new Map();
+// The site runs on several load-balanced servers, told apart by the ARRAffinity cookie, and
+// they don't always agree: in December 2026 one of three returned only the first day of each
+// film's showtimes. So we find the servers once, ask each of them for every page (sending its
+// ARRAffinity cookie pins a request to it), and merge everything they return.
+const SERVER_DISCOVERY_FETCHES = 8;
+// On top of fetchText's own delay: asking every server multiplies requests, and the site
+// answers bursts with 403s.
+const EXTRA_DELAY_MS = 800;
+let serversPromise = null;
+
+function serverId(headers) {
+  const cookies = headers.getSetCookie?.() ?? [headers.get('set-cookie') ?? ''];
+  for (const cookie of cookies) {
+    const match = /(?:^|[\s,;])ARRAffinity=([^;,\s]+)/.exec(cookie);
+    if (match) return match[1];
+  }
+  return null;
+}
+
+// Fresh, cookieless requests land on a random server. Returns [] if the site sets no
+// affinity cookie, in which case pages are fetched once without one.
+function getServers(url) {
+  serversPromise ??= (async () => {
+    const servers = new Set();
+    for (let i = 0; i < SERVER_DISCOVERY_FETCHES; i++) {
+      await sleep(EXTRA_DELAY_MS);
+      const id = serverId((await fetchTextWithHeaders(url)).headers);
+      if (id) servers.add(id);
+    }
+    console.log(`Site servers found: ${servers.size}`);
+    return [...servers];
+  })();
+  return serversPromise;
+}
+
+// extract(html) returns an array of items; key(item) identifies an item for merging.
+async function fetchAcrossServers(url, extract, key) {
+  const servers = await getServers(url);
+  const merged = new Map();
+  const counts = [];
+  let firstHtml = null;
+
+  for (const server of servers.length ? servers : [null]) {
+    await sleep(EXTRA_DELAY_MS);
+    const init = server ? { headers: { cookie: `ARRAffinity=${server}` } } : {};
+    const { text: html } = await fetchTextWithHeaders(url, init);
+    firstHtml ??= html;
+    const items = extract(html);
+    counts.push(items.length);
+    for (const item of items) if (!merged.has(key(item))) merged.set(key(item), item);
+  }
+  if (new Set(counts).size > 1) console.log(`    servers disagreed (${counts.join(' / ')} items); merged to ${merged.size}`);
+  return { items: [...merged.values()], html: firstHtml };
+}
+
+function extractMovieUrls(html, city) {
+  const urls = [];
   for (const [, href] of html.matchAll(/href="([^"#?]*\/movie\/[^"#?]+)/gi)) {
     const url = new URL(href, BASE_URL);
     const [, , locationKey] = url.pathname.split('/');
-    if (locationKey?.toLowerCase() !== city.toLowerCase()) continue;
-    const key = url.pathname.toLowerCase().replace(/\/+$/, '');
-    if (!byKey.has(key)) byKey.set(key, url.href);
+    if (locationKey?.toLowerCase() === city.toLowerCase()) urls.push(url.href);
   }
-  return [...byKey.values()];
+  return urls;
+}
+
+const movieUrlKey = url => new URL(url).pathname.toLowerCase().replace(/\/+$/, '');
+
+async function getMovieUrls(city) {
+  const { items } = await fetchAcrossServers(
+    `${BASE_URL}/movie-theater/${city.toLowerCase()}`,
+    html => extractMovieUrls(html, city),
+    movieUrlKey,
+  );
+  return items;
 }
 
 // Returns [{ title, date, time }] or null if the page has no usable ld+json.
@@ -160,9 +225,18 @@ async function scrapeCity(city, { fromIso, toIso }) {
   for (const url of movieUrls) {
     const label = decodeURIComponent(url.split('/').pop());
     try {
-      const html = await fetchText(url);
-      let movieShowings = extractFromLdJson(html, city);
-      if (movieShowings === null) {
+      let sawLdJson = false;
+      const { items, html } = await fetchAcrossServers(
+        url,
+        page => {
+          const found = extractFromLdJson(page, city);
+          if (found) sawLdJson = true;
+          return found ?? [];
+        },
+        s => `${s.date}|${s.time}|${s.title}`,
+      );
+      let movieShowings = items;
+      if (!sawLdJson) {
         console.warn(`  ${label}: no ld+json screening list, using per-day endpoint`);
         movieShowings = await extractFromDayEndpoint(html, city, fromIso, toIso);
       }
