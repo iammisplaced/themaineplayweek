@@ -89,7 +89,8 @@ async function getMovieUrls(city) {
 
 // Returns [{ title, date, time }] or null if the page has no usable ld+json.
 function extractFromLdJson(html, city) {
-  const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+  // The site has served the type both plainly and with the "+" entity-encoded (&#x2B;).
+  const blocks = [...html.matchAll(/<script type="application\/ld(?:\+|&#x2B;|&#43;)json">([\s\S]*?)<\/script>/gi)];
   let sawItemList = false;
   const showings = [];
 
