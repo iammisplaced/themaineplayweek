@@ -349,20 +349,6 @@
         },
         {
           "date": "2026-12-15",
-          "time": "2:15 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/spider-man-brand-new-day-2",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
-        },
-        {
-          "date": "2026-12-15",
           "time": "6:15 PM",
           "isPremium": false,
           "festivalName": "",
@@ -5033,20 +5019,6 @@
           "ticketLink": "https://flagshipcinemas.com/waterville/movie/the-hunger-games-sunrise-on-the-reaping/",
           "latitude": 44.5428402,
           "longitude": -69.6614214
-        },
-        {
-          "date": "2026-12-15",
-          "time": "2:15 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Wells",
-          "theatreWebsite": "https://wells.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/wells/movie/the-hunger-games-sunrise-on-the-reaping/",
-          "latitude": 43.3004064,
-          "longitude": -70.583234
         },
         {
           "date": "2026-12-15",
@@ -11996,20 +11968,6 @@
           "ticketLink": "https://www.blackbearcinemas.com/movie/zero-ad-the-birth-of-christ",
           "latitude": 44.9059551,
           "longitude": -68.6911612
-        },
-        {
-          "date": "2026-12-15",
-          "time": "2:15 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Entertainment Luxury Cinemas",
-          "city": "South Portland",
-          "theatreWebsite": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond",
-          "ticketLink": "https://www.entertainmentcinemas.com/the-shops-at-clarks-pond/movie/28485",
-          "latitude": 43.6312987,
-          "longitude": -70.3244985
         },
         {
           "date": "2026-12-15",
