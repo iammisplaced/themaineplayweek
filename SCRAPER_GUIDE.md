@@ -10,7 +10,7 @@ Run `npm install` once, then:
 npm run scrape
 ```
 
-It asks for an end date (leave it blank for the next 7 days), then scrapes every Flagship, Smitty's, Regal, Apple Cinemas, CinemaPlus, Spotlight, Maine Film Center and Colonial theatre (Mobile Moviegoing's theatres are left out; see below) and saves everything to **one file, `scraped-all-showtimes.csv`**, in the project folder. Import that single file in the admin panel. You can skip the question:
+It asks for an end date (leave it blank for the next 7 days), then scrapes every Flagship, Smitty's, Regal, Apple Cinemas, CinemaPlus, Spotlight, Maine Film Center and Colonial theatre, plus Farmington's Narrow Gauge Cinema from CinemaClock (Mobile Moviegoing's theatres are left out; see below) and saves everything to **one file, `scraped-all-showtimes.csv`**, in the project folder. Import that single file in the admin panel. You can skip the question:
 
 ```bash
 npm run scrape -- --end=2026-11-30   # through Nov 30, inclusive
@@ -30,6 +30,7 @@ npm run scrape -- --days=14          # today plus the next 13 days
 | Spotlight Cinemas | `npm run scrape:spotlight` | Skowhegan | `scraped-{city}-spotlight-showtimes.csv` |
 | Maine Film Center | `npm run scrape:maine-film-center` | Waterville | `scraped-{city}-maine-film-center-showtimes.csv` |
 | Colonial Theatre | `npm run scrape:colonial` | Belfast | `scraped-{city}-colonial-showtimes.csv` |
+| CinemaClock listings | `npm run scrape:cinemaclock` | Farmington (Narrow Gauge Cinema) | `scraped-{city}-cinemaclock-showtimes.csv` |
 
 These write one CSV per theatre instead of the combined file. They all work the same way. Run with no options and they ask for a city (or `all`) and an end date, or pass options to skip the questions:
 
@@ -49,13 +50,13 @@ npm run scrape:regal -- --city=all --days=3
 ## Output
 
 Every scraper writes the same columns as the admin CSV template (see README):
-- `theatre_name` - `Flagship Cinemas`, `Smitty's Entertainment`, `Regal Cinemas` or `Apple Cinemas`, or the theatre's own name for CinemaPlus, Mobile Moviegoing, Spotlight, Maine Film Center and Colonial sites (`Bangor Mall Cinemas`, `Black Bear Cinemas`, ...); `theatre_city` tells theatres apart
+- `theatre_name` - `Flagship Cinemas`, `Smitty's Entertainment`, `Regal Cinemas` or `Apple Cinemas`, or the theatre's own name for CinemaPlus, Mobile Moviegoing, Spotlight, Maine Film Center, Colonial and CinemaClock theatres (`Bangor Mall Cinemas`, `Black Bear Cinemas`, ...); `theatre_city` tells theatres apart
 - `film_title` - movie title as listed by the theatre (Apple titles have extra spaces and a trailing `(2026)` removed; Bangor's titles are all caps on the site and are converted to title case; Mobile Moviegoing titles have extra spaces removed)
 - `show_date` - `YYYY-MM-DD`
 - `show_times` - pipe-separated, one row per film per date, duplicates removed (e.g. `12:30 PM|3:20 PM|6:00 PM`)
-- `premium_show_times` - premium-format showings: 3D, FPX and 4K Laser at Flagship; 3D, IMAX, RPX, 4DX and ScreenX at Regal; 3D, IMAX, ACX and ScreenX at Apple; 3D and IMAX at CinemaPlus, Mobile Moviegoing and Spotlight. Smitty's, the Maine Film Center and the Colonial don't mark formats.
+- `premium_show_times` - premium-format showings: 3D, FPX and 4K Laser at Flagship; 3D, IMAX, RPX, 4DX and ScreenX at Regal; 3D, IMAX, ACX and ScreenX at Apple; 3D and IMAX at CinemaPlus, Mobile Moviegoing, Spotlight and CinemaClock. Smitty's, the Maine Film Center and the Colonial don't mark formats.
 - `notes` - names the format of each premium time (`7:00 PM: IMAX; 9:30 PM: 3D`), and marks open-captioned times at the Maine Film Center (`1:55 PM: Open Captions`), shown when a visitor hovers or taps the time. Importing adds these to any note already saved for that date instead of replacing it.
-- `film_year` - Flagship and Regal (re-releases get the re-release year), and Apple and the Maine Film Center when the title ends in a year like `(2026)`
+- `film_year` - Flagship and Regal (re-releases get the re-release year), and Apple and the Maine Film Center when the title ends in a year like `(2026)`, and CinemaClock
 - `film_tmdb_id` - Flagship only
 - everything else is left blank for you to fill in
 
@@ -117,6 +118,13 @@ Titles are the box office's event names, which are cleaner than the website's (`
 
 A film playing in both rooms (City and Star) at the same time is listed once. Special events and one-off screenings come through like films. `film_year` and `film_tmdb_id` are left blank, and every showing is Dolby Atmos, which isn't a premium format. To add another CineSync theatre, add its city, name (as saved in the admin panel) and Buy Tickets URL to `THEATRES` in `scrape-colonial.mjs`.
 
+**CinemaClock** (no browser). Narrow Gauge Cinema in Farmington is read from its listing on cinemaclock.com, which the theatre's own site links to for its schedule. The scraper downloads the theatre's page once; it has every posted date's showtimes in its HTML. For each film it reads:
+1. The title, and `film_year` from the end of the film's link (`/movies/the-holiday-2006`).
+2. Each date (`Dec 18`, with no year, so January dates seen in December are filed under next year) and its times, from the 24-hour `data-time` on each one. After-midnight shows are filed under the next day.
+3. The format label on a group of times, if there is one. `3D` or `IMAX` (`PREMIUM_FORMATS`) goes to `premium_show_times`.
+
+Listings in a theatre's `skipTitles` are left out because they aren't public screenings (Farmington's `UMF` is for the university only); the scraper prints a line when it skips one. CinemaClock calls the theatre "Narrow Gauge Cinemas"; the CSV uses the saved name, "Narrow Gauge Cinema". To add another CinemaClock theatre, add its city, name (as saved in the admin panel) and page URL to `THEATRES` in `scrape-cinemaclock.mjs`.
+
 Timing: a full 7-day `npm run scrape` takes a few minutes; Apple is the slowest, at about one request per film per day.
 
 ## Import to the app
@@ -140,4 +148,5 @@ Timing: a full 7-day `npm run scrape` takes a few minutes; Apple is the slowest,
 - **Spotlight: "no showtimes found on the page"**: the site changed its markup. Compare a film card on the Skowhegan page with `parseDayPage` in `scrape-spotlight.mjs`.
 - **Maine Film Center: "No showtimes posted" when the website lists some**: the organization name may have changed. Look at `attribute_Organization` on a current film in `/events` and update `THEATRES` in `scrape-maine-film-center.mjs`.
 - **Colonial: "Timed out waiting for..."**: the site changed how it loads the schedule. Open the Buy Tickets page with the Network tab open, click a date, and compare the `cms_widget/index` request and the date buttons (`button.day_card`) with `scrape-colonial.mjs`.
+- **CinemaClock: "No showtimes found on the page" or "can't read the date"**: the site changed its markup, or has no listings for the theatre right now. Compare a film on the theatre's CinemaClock page with `parseTheatrePage` in `scripts/lib/cinemaclock.mjs`.
 - **Apple: "request kept failing"**: the API changed. Open a film on applecinemas.com with the Network tab open and compare the `Kiosk/...` requests with the ones in `scrape-apple-cinema.mjs`.
