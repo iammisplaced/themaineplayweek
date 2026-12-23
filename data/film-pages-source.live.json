@@ -1725,20 +1725,6 @@
         },
         {
           "date": "2026-12-23",
-          "time": "10:20 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/ebenezer/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-23",
           "time": "4:30 PM",
           "isPremium": false,
           "festivalName": "",
@@ -1764,20 +1750,6 @@
           "ticketLink": "https://flagshipcinemas.com/falmouth/movie/ebenezer/",
           "latitude": 43.7204846,
           "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-23",
-          "time": "10:20 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/ebenezer/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
         },
         {
           "date": "2026-12-23",
@@ -10519,20 +10491,6 @@
           "ticketLink": "https://www.applecinemas.com/Hunger-Games--Sunrise-on-the-Reaping-Early-Access/611fe9edf74bab2423301ee0/6adbd9bdbd16990ca8563eb9",
           "latitude": 43.6505461,
           "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-23",
-          "time": "10:20 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Saco",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fea26f74bab2423301ee4",
-          "ticketLink": "https://www.applecinemas.com/Hunger-Games--Sunrise-on-the-Reaping-Early-Access/611fea26f74bab2423301ee4/6adbd9bdbd16990ca8563eb9",
-          "latitude": 43.5285596,
-          "longitude": -70.4242145
         },
         {
           "date": "2026-12-23",
@@ -22500,20 +22458,6 @@
         },
         {
           "date": "2026-12-23",
-          "time": "10:20 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/Avengers--Doomsday/611fe9edf74bab2423301ee0/6a5aa255bb559b8ae580c86a",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-23",
           "time": "10:40 AM",
           "isPremium": false,
           "festivalName": "",
@@ -29459,6 +29403,20 @@
         {
           "date": "2026-12-23",
           "time": "12:30 PM",
+          "isPremium": false,
+          "festivalName": "",
+          "room": "",
+          "notes": "",
+          "theatre": "Bangor Mall Cinemas",
+          "city": "Bangor",
+          "theatreWebsite": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10",
+          "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/26225?date=2026-12-17",
+          "latitude": 44.8277689,
+          "longitude": -68.7524346
+        },
+        {
+          "date": "2026-12-23",
+          "time": "12:45 PM",
           "isPremium": false,
           "festivalName": "",
           "room": "",
