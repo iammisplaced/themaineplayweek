@@ -1154,38 +1154,9 @@
       "featuredOnPlayweek": false,
       "featuredOnPlayweekUrl": "",
       "theatres": [
-        "Braden Theater, Presque Isle",
         "Apple Cinemas, Westbrook"
       ],
       "showings": [
-        {
-          "date": "2026-12-23",
-          "time": "7:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Braden Theater",
-          "city": "Presque Isle",
-          "theatreWebsite": "bradentheater.com",
-          "ticketLink": "bradentheater.com",
-          "latitude": 46.6871109008789,
-          "longitude": -68.0131988525391
-        },
-        {
-          "date": "2026-12-24",
-          "time": "7:00 PM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Braden Theater",
-          "city": "Presque Isle",
-          "theatreWebsite": "bradentheater.com",
-          "ticketLink": "bradentheater.com",
-          "latitude": 46.6871109008789,
-          "longitude": -68.0131988525391
-        },
         {
           "date": "2026-12-23",
           "time": "3:20 PM",
@@ -2213,20 +2184,6 @@
           "ticketLink": "https://www.applecinemas.com/Ebenezer/611fe9edf74bab2423301ee0/6ad9095abd16990ca8563968",
           "latitude": 43.6505461,
           "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-23",
-          "time": "9:40 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Saco",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fea26f74bab2423301ee4",
-          "ticketLink": "https://www.applecinemas.com/Ebenezer/611fe9edf74bab2423301ee0/6ad9095abd16990ca8563968",
-          "latitude": 43.5285596,
-          "longitude": -70.4242145
         },
         {
           "date": "2026-12-23",
@@ -12577,20 +12534,6 @@
         },
         {
           "date": "2026-12-23",
-          "time": "9:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/Hexed--2026-/611fe9edf74bab2423301ee0/6ace5b97d7412b6a1f5cad35",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-23",
           "time": "12:30 PM",
           "isPremium": false,
           "festivalName": "",
@@ -14536,7 +14479,6 @@
         "Spotlight Cinemas, Skowhegan",
         "Flagship Cinemas, Falmouth",
         "Flagship Cinemas, Auburn",
-        "Flagship Cinemas, Waterville",
         "Flagship Cinemas, Wells",
         "Apple Cinemas, Westbrook",
         "Apple Cinemas, Saco",
@@ -14813,20 +14755,6 @@
         },
         {
           "date": "2026-12-23",
-          "time": "9:45 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/zero-ad-the-birth-of-christ/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
-        },
-        {
-          "date": "2026-12-23",
           "time": "11:45 AM",
           "isPremium": false,
           "festivalName": "",
@@ -14950,20 +14878,6 @@
           "ticketLink": "https://www.applecinemas.com/Zero-A-D---The-Birth-of-Christ-/611fe9edf74bab2423301ee0/6ae3c9e5a31b316cb0985c62",
           "latitude": 43.6505461,
           "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-23",
-          "time": "9:30 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Saco",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fea26f74bab2423301ee4",
-          "ticketLink": "https://www.applecinemas.com/Zero-A-D---The-Birth-of-Christ-/611fea26f74bab2423301ee4/6ae3c9e5a31b316cb0985c62",
-          "latitude": 43.5285596,
-          "longitude": -70.4242145
         },
         {
           "date": "2026-12-23",
@@ -22838,20 +22752,6 @@
         },
         {
           "date": "2026-12-23",
-          "time": "9:40 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/Avengers--Doomsday/611fe9edf74bab2423301ee0/6a5aa255bb559b8ae580c86a",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-23",
           "time": "10:20 AM",
           "isPremium": false,
           "festivalName": "",
@@ -29713,6 +29613,20 @@
         {
           "date": "2026-12-29",
           "time": "6:00 PM",
+          "isPremium": false,
+          "festivalName": "",
+          "room": "",
+          "notes": "",
+          "theatre": "Regal Cinemas",
+          "city": "Augusta",
+          "theatreWebsite": "https://www.regmovies.com/theatres/regal-augusta-1704",
+          "ticketLink": "https://www.regmovies.com/movies/avengers-doomsday-ho00012935?date=12-17-2026",
+          "latitude": 43.1490064,
+          "longitude": -70.6740573
+        },
+        {
+          "date": "2026-12-29",
+          "time": "7:00 PM",
           "isPremium": false,
           "festivalName": "",
           "room": "",
