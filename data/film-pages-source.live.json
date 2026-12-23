@@ -119,20 +119,6 @@
           "longitude": -68.5984425
         },
         {
-          "date": "2026-12-23",
-          "time": "10:15 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Narrow Gauge Cinema",
-          "city": "Farmington",
-          "theatreWebsite": "narrowgaugecinema.net",
-          "ticketLink": "narrowgaugecinema.net",
-          "latitude": 44.6694183349609,
-          "longitude": -70.1528244018555
-        },
-        {
           "date": "2026-12-24",
           "time": "10:15 AM",
           "isPremium": false,
@@ -1890,20 +1876,6 @@
           "ticketLink": "https://flagshipcinemas.com/wells/movie/ebenezer/",
           "latitude": 43.3004064,
           "longitude": -70.583234
-        },
-        {
-          "date": "2026-12-23",
-          "time": "9:50 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/Ebenezer/611fe9edf74bab2423301ee0/6ad9095abd16990ca8563968",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
         },
         {
           "date": "2026-12-23",
@@ -6171,20 +6143,6 @@
         },
         {
           "date": "2026-12-23",
-          "time": "10:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/Dune--Part-Three/611fe9edf74bab2423301ee0/6a7f9bbdb15e6cca59028245",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-23",
           "time": "11:00 AM",
           "isPremium": false,
           "festivalName": "",
@@ -6966,20 +6924,6 @@
           "ticketLink": "https://www.applecinemas.com/Dune--Part-Three/611fe9edf74bab2423301ee0/6a7f9bbdb15e6cca59028245",
           "latitude": 43.6505461,
           "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-23",
-          "time": "10:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Saco",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fea26f74bab2423301ee4",
-          "ticketLink": "https://www.applecinemas.com/Dune--Part-Three/611fe9edf74bab2423301ee0/6a7f9bbdb15e6cca59028245",
-          "latitude": 43.5285596,
-          "longitude": -70.4242145
         },
         {
           "date": "2026-12-23",
@@ -8408,20 +8352,6 @@
           "ticketLink": "https://www.smittyscinema.com/movie/DUNE-PART-THREE",
           "latitude": 43.8396584,
           "longitude": -70.4409439
-        },
-        {
-          "date": "2026-12-23",
-          "time": "10:15 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Regal Cinemas",
-          "city": "Augusta",
-          "theatreWebsite": "https://www.regmovies.com/theatres/regal-augusta-1704",
-          "ticketLink": "https://www.regmovies.com/movies/dune-part-three-ho00021206?date=12-17-2026",
-          "latitude": 43.1490064,
-          "longitude": -70.6740573
         },
         {
           "date": "2026-12-23",
@@ -11926,7 +11856,6 @@
         "Smitty's Entertainment, Sanford",
         "Smitty's Entertainment, Topsham",
         "Smitty's Entertainment, Windham",
-        "Regal Cinemas, Augusta",
         "Bangor Mall Cinemas, Bangor"
       ],
       "showings": [
@@ -13080,20 +13009,6 @@
         },
         {
           "date": "2026-12-23",
-          "time": "10:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Regal Cinemas",
-          "city": "Augusta",
-          "theatreWebsite": "https://www.regmovies.com/theatres/regal-augusta-1704",
-          "ticketLink": "https://www.regmovies.com/movies/hexed-ho00021512",
-          "latitude": 43.1490064,
-          "longitude": -70.6740573
-        },
-        {
-          "date": "2026-12-23",
           "time": "12:15 PM",
           "isPremium": false,
           "festivalName": "",
@@ -13423,20 +13338,6 @@
       ],
       "showings": [
         {
-          "date": "2026-12-23",
-          "time": "10:15 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Narrow Gauge Cinema",
-          "city": "Farmington",
-          "theatreWebsite": "narrowgaugecinema.net",
-          "ticketLink": "narrowgaugecinema.net",
-          "latitude": 44.6694183349609,
-          "longitude": -70.1528244018555
-        },
-        {
           "date": "2026-12-24",
           "time": "10:15 AM",
           "isPremium": false,
@@ -13451,34 +13352,6 @@
           "longitude": -70.1528244018555
         },
         {
-          "date": "2026-12-23",
-          "time": "9:50 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/polar-express-holiday-showing/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-23",
-          "time": "10:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/polar-express-holiday-showing/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
           "date": "2026-12-24",
           "time": "9:50 AM",
           "isPremium": false,
@@ -13505,20 +13378,6 @@
           "ticketLink": "https://flagshipcinemas.com/falmouth/movie/polar-express-holiday-showing/",
           "latitude": 43.7204846,
           "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-23",
-          "time": "10:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/polar-express-holiday-showing/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
         },
         {
           "date": "2026-12-24",
@@ -13549,20 +13408,6 @@
           "longitude": -70.2260427
         },
         {
-          "date": "2026-12-23",
-          "time": "10:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/polar-express-holiday-showing/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
           "date": "2026-12-24",
           "time": "9:50 AM",
           "isPremium": false,
@@ -13589,20 +13434,6 @@
           "ticketLink": "https://flagshipcinemas.com/thomaston/movie/polar-express-holiday-showing/",
           "latitude": 44.0958045,
           "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-23",
-          "time": "10:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/polar-express-holiday-showing/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
         },
         {
           "date": "2026-12-24",
@@ -15635,7 +15466,8 @@
         "Smitty's Entertainment, Sanford",
         "Smitty's Entertainment, Topsham",
         "Smitty's Entertainment, Windham",
-        "Regal Cinemas, Augusta"
+        "Regal Cinemas, Augusta",
+        "Bangor Mall Cinemas, Bangor"
       ],
       "showings": [
         {
@@ -17040,20 +16872,6 @@
         },
         {
           "date": "2026-12-23",
-          "time": "10:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Narrow Gauge Cinema",
-          "city": "Farmington",
-          "theatreWebsite": "narrowgaugecinema.net",
-          "ticketLink": "narrowgaugecinema.net",
-          "latitude": 44.6694183349609,
-          "longitude": -70.1528244018555
-        },
-        {
-          "date": "2026-12-23",
           "time": "12:15 PM",
           "isPremium": false,
           "festivalName": "",
@@ -17572,36 +17390,8 @@
         },
         {
           "date": "2026-12-23",
-          "time": "10:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/avengers-doomsday/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-23",
-          "time": "10:15 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/avengers-doomsday/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-23",
           "time": "11:00 AM",
-          "isPremium": true,
+          "isPremium": false,
           "festivalName": "",
           "room": "",
           "notes": "3D",
@@ -17615,7 +17405,7 @@
         {
           "date": "2026-12-23",
           "time": "11:00 AM",
-          "isPremium": false,
+          "isPremium": true,
           "festivalName": "",
           "room": "",
           "notes": "3D",
@@ -18762,20 +18552,6 @@
         },
         {
           "date": "2026-12-23",
-          "time": "10:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/avengers-doomsday/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
-        },
-        {
-          "date": "2026-12-23",
           "time": "11:00 AM",
           "isPremium": false,
           "festivalName": "",
@@ -20190,20 +19966,6 @@
         },
         {
           "date": "2026-12-23",
-          "time": "10:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/avengers-doomsday/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-23",
           "time": "10:30 AM",
           "isPremium": false,
           "festivalName": "",
@@ -21265,20 +21027,6 @@
           "ticketLink": "https://flagshipcinemas.com/thomaston/movie/avengers-doomsday/",
           "latitude": 44.0958045,
           "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-23",
-          "time": "10:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/avengers-doomsday/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
         },
         {
           "date": "2026-12-23",
@@ -25230,20 +24978,6 @@
         },
         {
           "date": "2026-12-23",
-          "time": "10:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Saco",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fea26f74bab2423301ee4",
-          "ticketLink": "https://www.applecinemas.com/Avengers--Doomsday/611fe9edf74bab2423301ee0/6a5aa255bb559b8ae580c86a",
-          "latitude": 43.5285596,
-          "longitude": -70.4242145
-        },
-        {
-          "date": "2026-12-23",
           "time": "10:30 AM",
           "isPremium": false,
           "festivalName": "",
@@ -28408,20 +28142,6 @@
         },
         {
           "date": "2026-12-23",
-          "time": "10:00 AM",
-          "isPremium": true,
-          "festivalName": "",
-          "room": "",
-          "notes": "3D",
-          "theatre": "Regal Cinemas",
-          "city": "Augusta",
-          "theatreWebsite": "https://www.regmovies.com/theatres/regal-augusta-1704",
-          "ticketLink": "https://www.regmovies.com/movies/avengers-doomsday-ho00012935?date=12-17-2026",
-          "latitude": 43.1490064,
-          "longitude": -70.6740573
-        },
-        {
-          "date": "2026-12-23",
           "time": "10:30 AM",
           "isPremium": false,
           "festivalName": "",
@@ -29637,6 +29357,118 @@
           "ticketLink": "https://www.regmovies.com/movies/avengers-doomsday-ho00012935?date=12-17-2026",
           "latitude": 43.1490064,
           "longitude": -70.6740573
+        },
+        {
+          "date": "2026-12-29",
+          "time": "7:30 PM",
+          "isPremium": false,
+          "festivalName": "",
+          "room": "",
+          "notes": "",
+          "theatre": "Regal Cinemas",
+          "city": "Augusta",
+          "theatreWebsite": "https://www.regmovies.com/theatres/regal-augusta-1704",
+          "ticketLink": "https://www.regmovies.com/movies/avengers-doomsday-ho00012935?date=12-17-2026",
+          "latitude": 43.1490064,
+          "longitude": -70.6740573
+        },
+        {
+          "date": "2026-12-29",
+          "time": "8:00 PM",
+          "isPremium": false,
+          "festivalName": "",
+          "room": "",
+          "notes": "",
+          "theatre": "Regal Cinemas",
+          "city": "Augusta",
+          "theatreWebsite": "https://www.regmovies.com/theatres/regal-augusta-1704",
+          "ticketLink": "https://www.regmovies.com/movies/avengers-doomsday-ho00012935?date=12-17-2026",
+          "latitude": 43.1490064,
+          "longitude": -70.6740573
+        },
+        {
+          "date": "2026-12-29",
+          "time": "9:35 PM",
+          "isPremium": false,
+          "festivalName": "",
+          "room": "",
+          "notes": "",
+          "theatre": "Regal Cinemas",
+          "city": "Augusta",
+          "theatreWebsite": "https://www.regmovies.com/theatres/regal-augusta-1704",
+          "ticketLink": "https://www.regmovies.com/movies/avengers-doomsday-ho00012935?date=12-17-2026",
+          "latitude": 43.1490064,
+          "longitude": -70.6740573
+        },
+        {
+          "date": "2026-12-29",
+          "time": "10:00 PM",
+          "isPremium": true,
+          "festivalName": "",
+          "room": "",
+          "notes": "3D",
+          "theatre": "Regal Cinemas",
+          "city": "Augusta",
+          "theatreWebsite": "https://www.regmovies.com/theatres/regal-augusta-1704",
+          "ticketLink": "https://www.regmovies.com/movies/avengers-doomsday-ho00012935?date=12-17-2026",
+          "latitude": 43.1490064,
+          "longitude": -70.6740573
+        },
+        {
+          "date": "2026-12-23",
+          "time": "11:30 AM",
+          "isPremium": false,
+          "festivalName": "",
+          "room": "",
+          "notes": "",
+          "theatre": "Bangor Mall Cinemas",
+          "city": "Bangor",
+          "theatreWebsite": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10",
+          "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/26225?date=2026-12-17",
+          "latitude": 44.8277689,
+          "longitude": -68.7524346
+        },
+        {
+          "date": "2026-12-23",
+          "time": "12:00 PM",
+          "isPremium": true,
+          "festivalName": "",
+          "room": "",
+          "notes": "3D",
+          "theatre": "Bangor Mall Cinemas",
+          "city": "Bangor",
+          "theatreWebsite": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10",
+          "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/26225?date=2026-12-17",
+          "latitude": 44.8277689,
+          "longitude": -68.7524346
+        },
+        {
+          "date": "2026-12-23",
+          "time": "12:15 PM",
+          "isPremium": false,
+          "festivalName": "",
+          "room": "",
+          "notes": "",
+          "theatre": "Bangor Mall Cinemas",
+          "city": "Bangor",
+          "theatreWebsite": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10",
+          "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/26225?date=2026-12-17",
+          "latitude": 44.8277689,
+          "longitude": -68.7524346
+        },
+        {
+          "date": "2026-12-23",
+          "time": "12:30 PM",
+          "isPremium": false,
+          "festivalName": "",
+          "room": "",
+          "notes": "",
+          "theatre": "Bangor Mall Cinemas",
+          "city": "Bangor",
+          "theatreWebsite": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10",
+          "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/26225?date=2026-12-17",
+          "latitude": 44.8277689,
+          "longitude": -68.7524346
         }
       ]
     },
@@ -36753,20 +36585,6 @@
         },
         {
           "date": "2026-12-23",
-          "time": "10:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/the-angry-birds-movie-3/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-23",
           "time": "12:20 PM",
           "isPremium": false,
           "festivalName": "",
@@ -37254,20 +37072,6 @@
           "ticketLink": "https://flagshipcinemas.com/falmouth/movie/the-angry-birds-movie-3/",
           "latitude": 43.7204846,
           "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-23",
-          "time": "10:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/the-angry-birds-movie-3/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
         },
         {
           "date": "2026-12-23",
@@ -37761,20 +37565,6 @@
         },
         {
           "date": "2026-12-23",
-          "time": "10:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/the-angry-birds-movie-3/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-23",
           "time": "12:20 PM",
           "isPremium": false,
           "festivalName": "",
@@ -38276,20 +38066,6 @@
           "ticketLink": "https://flagshipcinemas.com/thomaston/movie/the-angry-birds-movie-3/",
           "latitude": 44.0958045,
           "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-23",
-          "time": "10:00 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/the-angry-birds-movie-3/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
         },
         {
           "date": "2026-12-23",
