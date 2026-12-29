@@ -4277,20 +4277,6 @@
         },
         {
           "date": "2026-12-29",
-          "time": "10:15 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/Dune--Part-Three/611fe9edf74bab2423301ee0/6a7f9bbdb15e6cca59028245",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-29",
           "time": "11:10 AM",
           "isPremium": false,
           "festivalName": "",
@@ -6066,20 +6052,6 @@
           "ticketLink": "https://www.smittyscinema.com/movie/DUNE-PART-THREE",
           "latitude": 43.8396584,
           "longitude": -70.4409439
-        },
-        {
-          "date": "2026-12-29",
-          "time": "10:15 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Regal Cinemas",
-          "city": "Augusta",
-          "theatreWebsite": "https://www.regmovies.com/theatres/regal-augusta-1704",
-          "ticketLink": "https://www.regmovies.com/movies/dune-part-three-ho00021206?date=12-17-2026",
-          "latitude": 43.1490064,
-          "longitude": -70.6740573
         },
         {
           "date": "2026-12-29",
@@ -8533,20 +8505,6 @@
         },
         {
           "date": "2026-12-29",
-          "time": "10:15 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Narrow Gauge Cinema",
-          "city": "Farmington",
-          "theatreWebsite": "narrowgaugecinema.net",
-          "ticketLink": "narrowgaugecinema.net",
-          "latitude": 44.6694183349609,
-          "longitude": -70.1528244018555
-        },
-        {
-          "date": "2026-12-29",
           "time": "1:15 PM",
           "isPremium": false,
           "festivalName": "",
@@ -8560,20 +8518,6 @@
           "longitude": -70.1528244018555
         },
         {
-          "date": "2026-12-29",
-          "time": "10:10 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/hexed/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
           "date": "2026-12-30",
           "time": "10:10 AM",
           "isPremium": false,
@@ -8714,20 +8658,6 @@
           "longitude": -70.2260427
         },
         {
-          "date": "2026-12-29",
-          "time": "10:10 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/hexed/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
           "date": "2026-12-30",
           "time": "10:10 AM",
           "isPremium": false,
@@ -8796,20 +8726,6 @@
           "ticketLink": "https://flagshipcinemas.com/thomaston/movie/hexed/",
           "latitude": 44.0958045,
           "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-29",
-          "time": "10:10 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/hexed/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
         },
         {
           "date": "2026-12-30",
@@ -19837,20 +19753,6 @@
         },
         {
           "date": "2026-12-29",
-          "time": "10:15 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Saco",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fea26f74bab2423301ee4",
-          "ticketLink": "https://www.applecinemas.com/Avengers--Doomsday/611fe9edf74bab2423301ee0/6a5aa255bb559b8ae580c86a",
-          "latitude": 43.5285596,
-          "longitude": -70.4242145
-        },
-        {
-          "date": "2026-12-29",
           "time": "11:00 AM",
           "isPremium": false,
           "festivalName": "",
@@ -24370,6 +24272,20 @@
           "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/26225?date=2026-12-17",
           "latitude": 44.8277689,
           "longitude": -68.7524346
+        },
+        {
+          "date": "2027-01-03",
+          "time": "6:45 PM",
+          "isPremium": false,
+          "festivalName": "",
+          "room": "",
+          "notes": "",
+          "theatre": "Bangor Mall Cinemas",
+          "city": "Bangor",
+          "theatreWebsite": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10",
+          "ticketLink": "https://www.yourneighborhoodtheatre.com/bangor-mall-cinema-10/movie/26225?date=2026-12-17",
+          "latitude": 44.8277689,
+          "longitude": -68.7524346
         }
       ]
     },
@@ -25004,20 +24920,6 @@
         },
         {
           "date": "2026-12-29",
-          "time": "10:15 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Narrow Gauge Cinema",
-          "city": "Farmington",
-          "theatreWebsite": "narrowgaugecinema.net",
-          "ticketLink": "narrowgaugecinema.net",
-          "latitude": 44.6694183349609,
-          "longitude": -70.1528244018555
-        },
-        {
-          "date": "2026-12-29",
           "time": "1:00 PM",
           "isPremium": false,
           "festivalName": "",
@@ -25508,20 +25410,6 @@
         },
         {
           "date": "2026-12-29",
-          "time": "10:15 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/jumanji-open-world/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-29",
           "time": "1:00 PM",
           "isPremium": false,
           "festivalName": "",
@@ -25995,20 +25883,6 @@
           "ticketLink": "https://flagshipcinemas.com/falmouth/movie/jumanji-open-world/",
           "latitude": 43.7204846,
           "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-29",
-          "time": "10:15 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Auburn",
-          "theatreWebsite": "https://auburn.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/auburn/movie/jumanji-open-world/",
-          "latitude": 44.127541,
-          "longitude": -70.2260427
         },
         {
           "date": "2026-12-29",
@@ -26502,20 +26376,6 @@
         },
         {
           "date": "2026-12-29",
-          "time": "10:15 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/jumanji-open-world/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-29",
           "time": "1:00 PM",
           "isPremium": false,
           "festivalName": "",
@@ -26989,20 +26849,6 @@
           "ticketLink": "https://flagshipcinemas.com/thomaston/movie/jumanji-open-world/",
           "latitude": 44.0958045,
           "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-29",
-          "time": "10:15 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/jumanji-open-world/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
         },
         {
           "date": "2026-12-29",
@@ -44128,20 +43974,6 @@
         },
         {
           "date": "2026-12-29",
-          "time": "10:05 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Falmouth",
-          "theatreWebsite": "https://falmouth.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/falmouth/movie/mr-irrelevant/",
-          "latitude": 43.7204846,
-          "longitude": -70.2352727
-        },
-        {
-          "date": "2026-12-29",
           "time": "12:40 PM",
           "isPremium": false,
           "festivalName": "",
@@ -45038,20 +44870,6 @@
         },
         {
           "date": "2026-12-29",
-          "time": "10:05 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Thomaston",
-          "theatreWebsite": "https://thomaston.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/thomaston/movie/mr-irrelevant/",
-          "latitude": 44.0958045,
-          "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-29",
           "time": "12:40 PM",
           "isPremium": false,
           "festivalName": "",
@@ -45525,20 +45343,6 @@
           "ticketLink": "https://flagshipcinemas.com/thomaston/movie/mr-irrelevant/",
           "latitude": 44.0958045,
           "longitude": -69.1374609
-        },
-        {
-          "date": "2026-12-29",
-          "time": "10:05 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Flagship Cinemas",
-          "city": "Waterville",
-          "theatreWebsite": "https://waterville.flagshipcinemas.com/",
-          "ticketLink": "https://flagshipcinemas.com/waterville/movie/mr-irrelevant/",
-          "latitude": 44.5428402,
-          "longitude": -69.6614214
         },
         {
           "date": "2026-12-29",
