@@ -645,20 +645,6 @@
         },
         {
           "date": "2026-12-29",
-          "time": "9:10 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Westbrook",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fe9edf74bab2423301ee0",
-          "ticketLink": "https://www.applecinemas.com/Wild-Horse-Nine-/611fe9edf74bab2423301ee0/6ac6f6c7bf3a97777157e1be",
-          "latitude": 43.6505461,
-          "longitude": -70.3465631
-        },
-        {
-          "date": "2026-12-29",
           "time": "2:40 PM",
           "isPremium": false,
           "festivalName": "",
@@ -3065,20 +3051,6 @@
           "ticketLink": "https://flagshipcinemas.com/waterville/movie/hexed/",
           "latitude": 44.5428402,
           "longitude": -69.6614214
-        },
-        {
-          "date": "2026-12-29",
-          "time": "9:10 AM",
-          "isPremium": false,
-          "festivalName": "",
-          "room": "",
-          "notes": "",
-          "theatre": "Apple Cinemas",
-          "city": "Saco",
-          "theatreWebsite": "https://www.applecinemas.com/home/611fea26f74bab2423301ee4",
-          "ticketLink": "https://www.applecinemas.com/Hexed--2026-/611fea26f74bab2423301ee4/6ace5b97d7412b6a1f5cad35",
-          "latitude": 43.5285596,
-          "longitude": -70.4242145
         },
         {
           "date": "2026-12-29",
