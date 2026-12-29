@@ -12264,6 +12264,69 @@
       ]
     },
     {
+      "id": 580352,
+      "title": "George Michael: The Faith Tour",
+      "year": 2026,
+      "tmdbId": "1649403",
+      "description": "A stunning delve into George Michael's 1988 Faith Tour, as shot live at the famous Palais Omnisports de Paris-Bercy. This exclusive footage, assembled from a 14-camera shoot captured on 35mm over two nights (30–31 May 1988), features the 24-year-old pop star at the height of his powers.",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
+      "director": "David Austin",
+      "genres": [
+        "Music",
+        "Documentary"
+      ],
+      "stars": [
+        "George Michael",
+        "Deon Estus",
+        "Moyes Lucas"
+      ],
+      "releaseDate": "2026-11-04",
+      "runtime": 101,
+      "certification": "NR",
+      "originalLanguage": "en",
+      "originalLanguageName": "English",
+      "popularity": 5.2588,
+      "voteAverage": 8.5,
+      "voteCount": 8,
+      "staffFavorite": false,
+      "staffFavoriteBy": "",
+      "featuredOnPlayweek": false,
+      "featuredOnPlayweekUrl": "",
+      "theatres": [
+        "Strand Theatre, Rockland"
+      ],
+      "showings": [
+        {
+          "date": "2027-01-02",
+          "time": "5:00 PM",
+          "isPremium": false,
+          "festivalName": "",
+          "room": "",
+          "notes": "",
+          "theatre": "Strand Theatre",
+          "city": "Rockland",
+          "theatreWebsite": "https://www.rocklandstrand.com/",
+          "ticketLink": "https://strandlive.eventive.org/Program_Guide/-6b25e2df97e5fed350fcd894",
+          "latitude": 44.1031144,
+          "longitude": -69.1088235
+        },
+        {
+          "date": "2027-01-03",
+          "time": "2:00 PM",
+          "isPremium": false,
+          "festivalName": "",
+          "room": "",
+          "notes": "",
+          "theatre": "Strand Theatre",
+          "city": "Rockland",
+          "theatreWebsite": "https://www.rocklandstrand.com/",
+          "ticketLink": "https://strandlive.eventive.org/Program_Guide/-6b25e2df97e5fed350fcd894",
+          "latitude": 44.1031144,
+          "longitude": -69.1088235
+        }
+      ]
+    },
+    {
       "id": 580356,
       "title": "The Apartment",
       "year": 1960,
